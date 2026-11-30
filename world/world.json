@@ -239,6 +239,43 @@
     "Planned shields come from the Reduce exposure risk playbook {{perception-reduce-exposure}}: the Risk Reduction Agent weighs patching through Intune against a temporary shield, recommends the safest response, and nothing is applied without approval.",
     "The Integrated Security Operations Center in Defender keeps the work in one place: core capabilities such as case management, playbooks, workbooks, user and entity behavior analytics (UEBA) and third-party ingestion are generally available {{isoc-core}}; the full breadth of SIEM capabilities is in preview {{isoc-full-siem}}, for eligible Microsoft Defender Suite, Microsoft 365 E5 and E7 customers."
    ]
+  },
+  {
+   "no": 7,
+   "id": "hunt-the-bug",
+   "title": "Hunt the Bug, Indra!",
+   "topic": "Codename MDASH and Defender for Cloud with GitHub: agentic code security",
+   "area": "cloud",
+   "season": "shadow-agents",
+   "path": "security/cloud/agentic-code-security",
+   "url": "https://indra-pr.github.io/comic/security/cloud/agentic-code-security/",
+   "published": "2026-11-30",
+   "updated": "2026-11-30",
+   "episodes": 1,
+   "summary": "The second way in is Fabrikam's own payments app. Codename MDASH sends a swarm of specialized agents through the code: they map, scan, debate, deduplicate and reproduce findings, turning hundreds of raw results into three real bugs. Defender for Cloud with GitHub shows which one is deployed and exposed, Copilot Autofix proposes the fix, and Indra insists on human review, which catches Mimic's fake fix. The exposed upload route is fixed first.",
+   "recap": "MDASH's agents found the bug in Fabrikam's own payments code, and Indra fixed the exposed upload route first after catching Mimic's fake fix.",
+   "indra": "Learns to fix what an attacker can actually reach first, and that every fix, even an AI's, gets a human review.",
+   "villain": "Nox's AI scanner raced to find a bug in Fabrikam's own code and Mimic tried to slip in a fake fix; both failed. Nox turns to the oldest machine in the building.",
+   "cast": [
+    "indra",
+    "rina",
+    "rook",
+    "cobalt",
+    "sage",
+    "nox",
+    "mimic"
+   ],
+   "places": [
+    "office",
+    "soc",
+    "hideout"
+   ],
+   "learned": [
+    "Codename MDASH {{mdash}} is an agentic code security system, in preview for eligible organizations: 100+ specialized AI agents map the attack surface, scan the code, debate every finding to throw out false alarms, deduplicate and, where possible, reproduce the bug.",
+    "The Defender for Cloud and GitHub Code Security integration {{dfc-github-code-security}}, generally available, links code findings to runtime context (deployed? internet-exposed?), so teams can fix the bug an attacker can reach first.",
+    "Copilot Autofix proposes the fix as a pull request, and every fix, even an AI's, gets a human review before it merges.",
+    "Fine print: signing up for MDASH doesn't guarantee access (work with your account team to be nominated), and it runs on a dedicated Microsoft Foundry resource {{mdash}}; the integration needs a GitHub connector, a GitHub Advanced Security licence and Defender CSPM {{dfc-github-code-security}}."
+   ]
   }
  ],
  "hooks": [
@@ -294,11 +331,18 @@
    "id": "T8",
    "text": "Nox's scanners keep probing an upload route in Fabrikam's own payments app: he believes the bank's own code hides a second way in.",
    "from": "shield-the-gap",
+   "status": "resolved",
+   "resolvedIn": "hunt-the-bug"
+  },
+  {
+   "id": "T9",
+   "text": "Locked out of the new code, Nox is going after Fabrikam's oldest machine: a forgotten on-premises server in the basement.",
+   "from": "hunt-the-bug",
    "status": "open"
   }
  ],
  "styleText": "Japanese manga comic art in dramatic black and white: clean, confident ink contour lines with a strong hierarchy of thick and thin strokes; shading built from screentone halftone dots, tone gradients and fine crosshatching instead of painterly blending; large spot blacks for hair and deep shadows and open white paper for highlights; expressive faces with large eyes, sharply shaped brows and a simplified nose and mouth; crisp printed-manga clarity. Strictly monochrome: black ink, white paper and grey screentone only, no colour.",
- "updated": "2026-11-30T23:55:45",
+ "updated": "2026-11-30T23:56:24",
  "seasons": [
   {
    "id": "the-long-night",

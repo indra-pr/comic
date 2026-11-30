@@ -56,6 +56,61 @@
    "chapter": 2
   },
   {
+   "id": "hunt-the-bug",
+   "slug": "agentic-code-security",
+   "domain": "security",
+   "area": "cloud",
+   "path": "security/cloud/agentic-code-security",
+   "url": "https://indra-pr.github.io/comic/security/cloud/agentic-code-security/",
+   "title": "Hunt the Bug, Indra!",
+   "tagline": "A manga about finding the bug in your own code before an attacker's AI does: a swarm of agents that scans and debates, runtime context that says what to fix first, and a human review for every fix.",
+   "topic": "Codename MDASH and Defender for Cloud with GitHub: agentic code security",
+   "lang": "en",
+   "episodes": 1,
+   "panels": 45,
+   "quizzes": 2,
+   "minutes": 6,
+   "voiced": true,
+   "cover": "security/cloud/agentic-code-security/assets/bg/office-sm.webp",
+   "hero": "security/cloud/agentic-code-security/assets/ch/indra-determined.webp",
+   "cast": [
+    "indra",
+    "rina",
+    "rook",
+    "cobalt",
+    "sage",
+    "nox",
+    "mimic"
+   ],
+   "updated": "2026-11-30",
+   "build": "bc3b85b62df5",
+   "chars": [
+    {
+     "id": "indra",
+     "x": "think",
+     "kind": "human",
+     "side": "team",
+     "img": "security/cloud/agentic-code-security/assets/ch/indra-think.webp"
+    },
+    {
+     "id": "rina",
+     "x": "base",
+     "kind": "human",
+     "side": "team",
+     "img": "security/cloud/agentic-code-security/assets/ch/rina-base.webp"
+    },
+    {
+     "id": "rook",
+     "x": "base",
+     "kind": "bot",
+     "side": "team",
+     "img": "security/cloud/agentic-code-security/assets/ch/rook-base.webp"
+    }
+   ],
+   "season": "shadow-agents",
+   "chapter": 7
+  },
+  {
    "id": "lock-the-laptops",
    "slug": "intune-agents",
    "domain": "security",

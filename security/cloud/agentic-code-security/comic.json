@@ -1,0 +1,38 @@
+{
+ "id": "hunt-the-bug",
+ "title": "Hunt the Bug, Indra!",
+ "tagline": "A manga about finding the bug in your own code before an attacker's AI does: a swarm of agents that scans and debates, runtime context that says what to fix first, and a human review for every fix.",
+ "lang": "en",
+ "episodes": 1,
+ "panels": 45,
+ "quizzes": 2,
+ "minutes": 6,
+ "voiced": true,
+ "cover": "assets/bg/office-sm.webp",
+ "hero": "assets/ch/indra-determined.webp",
+ "chars": [
+  {
+   "id": "indra",
+   "x": "think",
+   "kind": "human",
+   "side": "team",
+   "img": "assets/ch/indra-think.webp"
+  },
+  {
+   "id": "rina",
+   "x": "base",
+   "kind": "human",
+   "side": "team",
+   "img": "assets/ch/rina-base.webp"
+  },
+  {
+   "id": "rook",
+   "x": "base",
+   "kind": "bot",
+   "side": "team",
+   "img": "assets/ch/rook-base.webp"
+  }
+ ],
+ "updated": "2026-11-30",
+ "build": "bc3b85b62df5"
+}
