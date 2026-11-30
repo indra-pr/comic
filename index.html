@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Comic Learning · Microsoft Security as interactive manga</title>
+<link rel="icon" type="image/webp" href="cast/indra/avatar.webp">
 <meta name="description" content="Interactive manga that make Microsoft Security easy to understand: a real plot, whiteboard cards, quizzes and character voices. Starring Indra.">
 <meta property="og:title" content="Comic Learning · Microsoft Security as interactive manga">
 <meta property="og:description" content="Interactive manga that make Microsoft Security easy to understand. Starring Indra.">
@@ -70,7 +71,8 @@ main{max-width:1240px;margin:0 auto;padding:clamp(26px,4vw,46px) clamp(14px,4vw,
 .f-reset{padding:0;border:0;background:none;color:var(--spot);font:inherit;font-size:14px;font-weight:800;text-decoration:underline;cursor:pointer}
 .fb:focus-visible,.btn:focus-visible,.f-reset:focus-visible,.card:focus-visible,.chip:focus-visible,.av:focus-visible{outline:3px solid var(--spot);outline-offset:3px}
 
-/* SFX burst fired by a filter button */
+/* SFX burst fired by a filter button; ghosts are the leaving cards' copies that shrink away in place */
+.ghosts{position:absolute;left:0;top:0;z-index:40;pointer-events:none}
 .sfx{position:absolute;z-index:60;display:grid;place-items:center;width:94px;height:94px;margin:-47px 0 0 -47px;pointer-events:none;isolation:isolate;color:#fff;font-family:var(--letter);font-size:24px;letter-spacing:.04em;line-height:1;-webkit-text-stroke:5px var(--ink);paint-order:stroke fill;white-space:nowrap}
 .sfx::before,.sfx::after{content:"";position:absolute;z-index:-1;clip-path:var(--burst)}
 .sfx::before{inset:0;background:var(--ink)}
@@ -262,12 +264,26 @@ footer{max-width:1240px;margin:0 auto;padding:10px clamp(14px,4vw,40px) 44px;col
     });
   }
 
-  // MixItUp-style motion, inked: leaving cards shrink away with a twist, the rest slide to their new place (FLIP),
-  // new cards pop in one after another; season splashes fold away or drop in
-  var seq = 0;
+  // MixItUp-style motion, inked, all at once: a ghost of each leaving card shrinks away with a twist where it stood
+  // while the rest slide to their new place (FLIP) and new cards pop in one after another; season splashes fold away
+  // or drop in. Nothing waits for anything, so the page never goes blank between the two moves.
+  var layer = null;
+  function ghost(el, frames, ms) {
+    var r = el.getBoundingClientRect();
+    if (!r.width || !r.height) return;
+    if (!layer) { layer = document.createElement('div'); layer.className = 'ghosts'; layer.setAttribute('aria-hidden', 'true'); document.body.appendChild(layer); }
+    var g = el.cloneNode(true);
+    all('[id]', g).forEach(function (n) { n.removeAttribute('id'); });
+    g.removeAttribute('href');
+    g.style.cssText = 'position:absolute;left:' + (r.left + window.pageXOffset) + 'px;top:' + (r.top + window.pageYOffset) + 'px;width:' + r.width + 'px;height:' + r.height + 'px;margin:0';
+    layer.appendChild(g);
+    var bye = function () { g.remove(); };
+    g.animate(frames, { duration: ms, easing: 'cubic-bezier(.55,0,.9,.4)', fill: 'forwards' }).finished.then(bye, bye);
+  }
   function apply(animate) {
-    var my = ++seq, move = animate && !calm();
+    var move = animate && !calm();
     cards.concat(heads, [empty]).forEach(stop);
+    if (layer) layer.textContent = '';
     var want = cards.map(fits);
     var leaving = cards.filter(function (c, i) { return !c.hidden && !want[i]; });
     var entering = cards.filter(function (c, i) { return c.hidden && want[i]; });
@@ -275,39 +291,31 @@ footer{max-width:1240px;margin:0 auto;padding:10px clamp(14px,4vw,40px) 44px;col
     var headsOut = heads.filter(function (h, i) { return !secs[i].hidden && !secWant[i]; });
     var headsIn = heads.filter(function (h, i) { return secs[i].hidden && secWant[i]; });
     var first = new Map();
-    if (move) cards.concat(heads).forEach(function (el) { if (shown(el)) first.set(el, el.getBoundingClientRect()); });
-    var outs = !move ? [] : leaving.map(function (c, i) {
-      return c.animate([{ transform: 'none', opacity: 1 }, { transform: 'scale(.3) rotate(' + (i % 2 ? 10 : -10) + 'deg)', opacity: 0 }],
-        { duration: 230, easing: 'cubic-bezier(.55,0,.9,.4)', fill: 'forwards' });
-    }).concat(headsOut.map(function (el) {
-      return el.animate([{ transform: 'none', opacity: 1 }, { transform: 'translateY(-16px) scale(.97)', opacity: 0 }], { duration: 230, easing: 'ease-in', fill: 'forwards' });
-    }));
-    function land() {
-      if (my !== seq) return;
-      leaving.forEach(function (c) { c.hidden = true; });
-      entering.forEach(function (c) { c.hidden = false; });
-      arrange();
-      secs.forEach(function (s, i) { s.hidden = !secWant[i]; });
-      outs.forEach(function (a) { a.cancel(); });
-      var n = want.filter(Boolean).length, wasEmpty = !empty.hidden;
-      count.textContent = n === cards.length ? (n === 1 ? '1 chapter' : 'All ' + n + ' chapters') : 'Showing ' + n + ' of ' + cards.length + ' chapters';
-      empty.hidden = n > 0;
-      reset.hidden = KEYS.every(function (k) { return S[k] === DEF[k]; });
-      if (!move) return;
-      cards.concat(heads).forEach(function (el) {
-        if (!first.has(el) || !shown(el) || entering.indexOf(el) >= 0 || headsIn.indexOf(el) >= 0) return;
-        var a = first.get(el), b = el.getBoundingClientRect(), dx = a.left - b.left, dy = a.top - b.top;
-        if (Math.abs(dx) > 0.5 || Math.abs(dy) > 0.5) el.animate([{ transform: 'translate(' + dx + 'px,' + dy + 'px)' }, { transform: 'none' }], { duration: 460, easing: 'cubic-bezier(.2,.9,.3,1)' });
-      });
-      headsIn.forEach(function (el) { el.animate([{ transform: 'translateY(18px)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 340, easing: 'ease-out', fill: 'backwards' }); });
-      entering.forEach(function (c, i) {
-        c.animate([{ transform: 'scale(.3) rotate(8deg)', opacity: 0 }, { transform: 'scale(1.07) rotate(-1.5deg)', opacity: 1, offset: 0.62 }, { transform: 'none', opacity: 1 }],
-          { duration: 480, delay: 70 + 60 * i, easing: 'cubic-bezier(.3,.7,.4,1)', fill: 'backwards' });
-      });
-      if (!n && !wasEmpty) empty.animate([{ transform: 'scale(.92)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 300, easing: 'ease-out' });
+    if (move) {
+      cards.concat(heads).forEach(function (el) { if (shown(el)) first.set(el, el.getBoundingClientRect()); });
+      leaving.forEach(function (c, i) { ghost(c, [{ transform: 'none', opacity: 1 }, { transform: 'scale(.3) rotate(' + (i % 2 ? 10 : -10) + 'deg)', opacity: 0 }], 300); });
+      headsOut.forEach(function (h) { ghost(h, [{ transform: 'none', opacity: 1 }, { transform: 'translateY(-18px) scale(.96)', opacity: 0 }], 300); });
     }
-    if (outs.length) Promise.all(outs.map(function (a) { return a.finished.catch(function () {}); })).then(land);
-    else land();
+    leaving.forEach(function (c) { c.hidden = true; });
+    entering.forEach(function (c) { c.hidden = false; });
+    arrange();
+    secs.forEach(function (s, i) { s.hidden = !secWant[i]; });
+    var n = want.filter(Boolean).length, wasEmpty = !empty.hidden;
+    count.textContent = n === cards.length ? (n === 1 ? '1 chapter' : 'All ' + n + ' chapters') : 'Showing ' + n + ' of ' + cards.length + ' chapters';
+    empty.hidden = n > 0;
+    reset.hidden = KEYS.every(function (k) { return S[k] === DEF[k]; });
+    if (!move) return;
+    cards.concat(heads).forEach(function (el) {
+      if (!first.has(el) || !shown(el) || entering.indexOf(el) >= 0 || headsIn.indexOf(el) >= 0) return;
+      var a = first.get(el), b = el.getBoundingClientRect(), dx = a.left - b.left, dy = a.top - b.top;
+      if (Math.abs(dx) > 0.5 || Math.abs(dy) > 0.5) el.animate([{ transform: 'translate(' + dx + 'px,' + dy + 'px)' }, { transform: 'none' }], { duration: 520, easing: 'cubic-bezier(.2,.9,.3,1)' });
+    });
+    headsIn.forEach(function (el) { el.animate([{ transform: 'translateY(22px)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 380, delay: 80, easing: 'ease-out', fill: 'backwards' }); });
+    entering.forEach(function (c, i) {
+      c.animate([{ transform: 'scale(.3) rotate(8deg)', opacity: 0 }, { transform: 'scale(1.07) rotate(-1.5deg)', opacity: 1, offset: 0.62 }, { transform: 'none', opacity: 1 }],
+        { duration: 480, delay: 140 + 60 * i, easing: 'cubic-bezier(.3,.7,.4,1)', fill: 'backwards' });
+    });
+    if (!n && !wasEmpty) empty.animate([{ transform: 'scale(.92)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 320, delay: 120, easing: 'ease-out', fill: 'backwards' });
   }
 
   // the pressed button squashes and an SFX bursts off its corner
