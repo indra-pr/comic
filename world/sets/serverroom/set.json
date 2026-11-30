@@ -1,0 +1,11 @@
+{
+ "name": "Fabrikam server room",
+ "label": "Fabrikam server room",
+ "scene": "the basement server room under Fabrikam Tower late at night: long rows of humming server racks with small blinking status lights, a raised floor with cable trays, cold aisle lighting, one old bulky beige tower server and a dusty boxy monitor tucked in a corner rack among the modern machines, a pipe running along the ceiling, no people",
+ "time": "night",
+ "debut": "harden-the-core",
+ "appearances": [
+  "harden-the-core"
+ ],
+ "updated": "2026-11-30T23:57:01"
+}

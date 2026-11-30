@@ -276,6 +276,45 @@
     "Copilot Autofix proposes the fix as a pull request, and every fix, even an AI's, gets a human review before it merges.",
     "Fine print: signing up for MDASH doesn't guarantee access (work with your account team to be nominated), and it runs on a dedicated Microsoft Foundry resource {{mdash}}; the integration needs a GitHub connector, a GitHub Advanced Security licence and Defender CSPM {{dfc-github-code-security}}."
    ]
+  },
+  {
+   "no": 8,
+   "id": "harden-the-core",
+   "title": "Harden the Core, Indra!",
+   "topic": "Secure foundations: on-premises servers, Windows Server 2028 and post-quantum cryptography",
+   "area": "zero-trust",
+   "season": "shadow-agents",
+   "path": "security/zero-trust/secure-foundations",
+   "url": "https://indra-pr.github.io/comic/security/zero-trust/secure-foundations/",
+   "published": "2026-11-30",
+   "updated": "2026-11-30",
+   "episodes": 1,
+   "summary": "Nox goes after a forgotten on-premises mail server in the basement and starts copying encrypted traffic to decrypt it years later. Indra and Sage patch, harden and isolate the old server and plan its move to Microsoft 365, following Microsoft's on-premises security initiative. Rina explains harvest now, decrypt later and the post-quantum cryptography in Windows Server 2028, piloted in the lab. A confidential clean room pilot with a partner bank and January's AI Readiness Initiatives round out the plan.",
+   "recap": "Indra closed Fabrikam's oldest door, a forgotten basement server, and started the bank's post-quantum plan before Nox could use his harvested traffic.",
+   "indra": "Learns that security starts with the foundations: old servers, old cryptography and old habits, and that preview features belong in a test lab first.",
+   "villain": "Nox targeted a forgotten on-premises server and harvested encrypted traffic to decrypt later; isolation and hardening shut the door. He plans one last attack on every front at once.",
+   "cast": [
+    "indra",
+    "rina",
+    "rook",
+    "cobalt",
+    "sage",
+    "nox",
+    "mimic"
+   ],
+   "places": [
+    "serverroom",
+    "soc",
+    "office",
+    "hideout"
+   ],
+   "learned": [
+    "Harvest now, decrypt later: attackers copy encrypted traffic today and wait for a quantum computer that can break today's key exchange. Post-quantum cryptography resists that, and hybrid key exchange runs a classic and a post-quantum method together.",
+    "Microsoft's on-premises security initiative {{onprem-security}}: understand the risk, migrate eligible workloads to Microsoft 365, and harden supported Exchange, SharePoint and Skype for Business servers. Security updates, hardening guidance, health tools and emergency mitigation (where supported) are available today; more is planned from December 2026 into 2027, for supported releases only.",
+    "Windows Server 2028 {{ws2028}} is in preview, with hardened Server Core, Trusted Launch for Generation 2 VMs and hybrid post-quantum key exchange: pilot it in a test lab first, because hardened defaults may break older protocols and legacy authentication.",
+    "Azure Confidential Clean Rooms {{acc-clean-room}}, in limited preview, run multiparty analytics in a trusted execution environment that keeps each party's raw data hidden from the others and from the cloud operator. Sign up first, and pilot with test data: not for production, personal or regulated data yet.",
+    "AI Readiness Initiatives {{perception-ai-readiness}} come to preview in Microsoft Perception in January 2027: initiatives aligned to Secure Now (patching, phishing-resistant admin passkeys, agent discovery and governance, email and file protection), tracked on live tenant data."
+   ]
   }
  ],
  "hooks": [
@@ -338,11 +377,18 @@
    "id": "T9",
    "text": "Locked out of the new code, Nox is going after Fabrikam's oldest machine: a forgotten on-premises server in the basement.",
    "from": "hunt-the-bug",
+   "status": "resolved",
+   "resolvedIn": "harden-the-core"
+  },
+  {
+   "id": "T10",
+   "text": "Nox is launching one last coordinated campaign across Fabrikam's clouds and partner apps, with Mimic hiding in the middle.",
+   "from": "harden-the-core",
    "status": "open"
   }
  ],
  "styleText": "Japanese manga comic art in dramatic black and white: clean, confident ink contour lines with a strong hierarchy of thick and thin strokes; shading built from screentone halftone dots, tone gradients and fine crosshatching instead of painterly blending; large spot blacks for hair and deep shadows and open white paper for highlights; expressive faces with large eyes, sharply shaped brows and a simplified nose and mouth; crisp printed-manga clarity. Strictly monochrome: black ink, white paper and grey screentone only, no colour.",
- "updated": "2026-11-30T23:56:24",
+ "updated": "2026-11-30T23:58:13",
  "seasons": [
   {
    "id": "the-long-night",

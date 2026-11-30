@@ -56,6 +56,61 @@
    "chapter": 2
   },
   {
+   "id": "harden-the-core",
+   "slug": "secure-foundations",
+   "domain": "security",
+   "area": "zero-trust",
+   "path": "security/zero-trust/secure-foundations",
+   "url": "https://indra-pr.github.io/comic/security/zero-trust/secure-foundations/",
+   "title": "Harden the Core, Indra!",
+   "tagline": "A manga about the oldest door in the building: harden and retire forgotten on-premises servers, plan for post-quantum cryptography, and pilot new protections in the lab first.",
+   "topic": "Secure foundations: on-premises servers, Windows Server 2028 and post-quantum cryptography",
+   "lang": "en",
+   "episodes": 1,
+   "panels": 45,
+   "quizzes": 2,
+   "minutes": 6,
+   "voiced": true,
+   "cover": "security/zero-trust/secure-foundations/assets/bg/serverroom-sm.webp",
+   "hero": "security/zero-trust/secure-foundations/assets/ch/indra-determined.webp",
+   "cast": [
+    "indra",
+    "rina",
+    "rook",
+    "cobalt",
+    "sage",
+    "nox",
+    "mimic"
+   ],
+   "updated": "2026-11-30",
+   "build": "d66a7557d3de",
+   "chars": [
+    {
+     "id": "indra",
+     "x": "surprised",
+     "kind": "human",
+     "side": "team",
+     "img": "security/zero-trust/secure-foundations/assets/ch/indra-surprised.webp"
+    },
+    {
+     "id": "rina",
+     "x": "serious",
+     "kind": "human",
+     "side": "team",
+     "img": "security/zero-trust/secure-foundations/assets/ch/rina-serious.webp"
+    },
+    {
+     "id": "sage",
+     "x": "base",
+     "kind": "bot",
+     "side": "team",
+     "img": "security/zero-trust/secure-foundations/assets/ch/sage-base.webp"
+    }
+   ],
+   "season": "shadow-agents",
+   "chapter": 8
+  },
+  {
    "id": "hunt-the-bug",
    "slug": "agentic-code-security",
    "domain": "security",
