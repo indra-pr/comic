@@ -5,7 +5,8 @@
  "time": "night",
  "debut": "count-every-agent",
  "appearances": [
-  "count-every-agent"
+  "count-every-agent",
+  "name-that-agent"
  ],
  "updated": "2026-11-30T13:47:55"
 }

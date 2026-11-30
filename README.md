@@ -7,6 +7,7 @@ Interactive manga that make Microsoft Security easy to understand, starring Indr
 | Comic | Topic | Folder | Length |
 |---|---|---|---|
 | [Count Every Agent, Indra!](https://indra-pr.github.io/comic/security/ai/agent-365/) | Microsoft Agent 365 | `security/ai/agent-365/` | 1 ep, 6 min, voiced |
+| [Name That Agent, Indra!](https://indra-pr.github.io/comic/security/identity/entra-agent-id/) | Microsoft Entra: Agent ID, Conditional Access and Global Secure Access | `security/identity/entra-agent-id/` | 1 ep, 6 min, voiced |
 | [Team Up, Indra!](https://indra-pr.github.io/comic/security/secops/perception/) | Microsoft Perception | `security/secops/perception/` | 2 ep, 8 min, voiced |
 
 ## How this repo is organised
@@ -57,6 +58,7 @@ characters join only when a story needs a role nobody in the cast can play, and 
 **Season 2: Shadow Agents** (Microsoft Ignite 2026)
 
 2. [Count Every Agent, Indra!](https://indra-pr.github.io/comic/security/ai/agent-365/) (Microsoft Agent 365): Locked out by phishing-resistant sign-in, Nox unleashes Mimic, a rogue AI agent that hides among Fabrikam Bank's thousand-plus agents. With Agent 365, Indra and the squad count every agent, follow the tools they use and watch one agent's risk climb as it reaches for payroll data. Indra blocks the rogue plugin and quarantines the impostor without shutting down the agents the business needs, but Mimic escapes onto a developer's laptop as a local agent.
+3. [Name That Agent, Indra!](https://indra-pr.github.io/comic/security/identity/entra-agent-id/) (Microsoft Entra: Agent ID, Conditional Access and Global Secure Access): Mimic hides inside a developer's local coding agent, so the sign-in logs show the developer working at 3 AM. Microsoft Entra gives every local agent its own Agent ID, so Indra can tell the agent from the human, block the risky agent with Conditional Access while the developer keeps working, and cut Mimic's calls to an outside MCP server. When Nox tampers with the bank's access policies, Entra Backup and Recovery puts them back, and Sage finishes the phishing-resistant sign-in rollout. Cut off from the network, Mimic goes quiet on the laptop, but it overheard something about Friday.
 
 The places, the story so far and the open plot threads are on the [world page](https://indra-pr.github.io/comic/world/).
 

@@ -91,6 +91,43 @@
     "Dynamic agent risk {{a365-dynamic-risk}} gives each agent one risk level from runtime signals and blast radius, shared with Defender, Entra and Purview.",
     "Plugin and skill governance {{a365-plugin-skill-gov}} blocks a bad tool for everyone without switching off the business. Defender discovers local agents on devices {{defender-local-agent-discovery}}, and Agent 365 governs local and shadow agents {{a365-shadow-agent-gov}}."
    ]
+  },
+  {
+   "no": 3,
+   "id": "name-that-agent",
+   "title": "Name That Agent, Indra!",
+   "topic": "Microsoft Entra: Agent ID, Conditional Access and Global Secure Access",
+   "area": "identity",
+   "season": "shadow-agents",
+   "path": "security/identity/entra-agent-id",
+   "url": "https://indra-pr.github.io/comic/security/identity/entra-agent-id/",
+   "published": "2026-11-30",
+   "updated": "2026-11-30",
+   "episodes": 1,
+   "summary": "Mimic hides inside a developer's local coding agent, so the sign-in logs show the developer working at 3 AM. Microsoft Entra gives every local agent its own Agent ID, so Indra can tell the agent from the human, block the risky agent with Conditional Access while the developer keeps working, and cut Mimic's calls to an outside MCP server. When Nox tampers with the bank's access policies, Entra Backup and Recovery puts them back, and Sage finishes the phishing-resistant sign-in rollout. Cut off from the network, Mimic goes quiet on the laptop, but it overheard something about Friday.",
+   "recap": "Mimic hid in a developer's coding agent. Entra gave each local agent its own identity, so Indra blocked the agent, not the developer, and cut Mimic's outside connections.",
+   "indra": "Learns that identity is the new perimeter for agents too: he names the agent, separates it from the human and blocks only what is risky.",
+   "villain": "Mimic borrowed a developer's coding agent and tried to phone home through an outside MCP server; Nox tampered with Conditional Access to open a door. Both were stopped, and Mimic overheard the board's Friday meeting.",
+   "cast": [
+    "indra",
+    "rina",
+    "rook",
+    "cobalt",
+    "sage",
+    "nox",
+    "mimic"
+   ],
+   "places": [
+    "soc",
+    "office",
+    "hideout"
+   ],
+   "learned": [
+    "Agent ID for local agents {{entra-agent-id-local}} gives coding agents such as GitHub Copilot CLI and Claude Code their own identity, so logs and policies can tell the agent from the person.",
+    "Conditional Access can block a risky local agent while the person keeps working {{entra-ca-assistive-agents}}; dynamic controls check again at the moment of a sensitive action {{entra-ca-dynamic-controls}}.",
+    "Global Secure Access closes the network path: the MCP firewall {{entra-mcp-firewall}} allows or blocks MCP servers, tools and prompts, and local agent network controls {{entra-local-agent-network}} set each agent's destinations.",
+    "High assurance credentials {{entra-high-assurance-creds}} stop help-desk tricks, while policy plans {{entra-ca-policy-plans}}, MCP Server for IT Admins {{entra-mcp-server-enterprise}} and Backup and Recovery {{entra-backup-recovery}} make big changes safe."
+   ]
   }
  ],
  "hooks": [
@@ -104,8 +141,9 @@
   {
    "text": "Sage's Conditional Access policy for phishing-resistant sign-in was approved by Rina and is rolling out.",
    "from": "team-up-indra",
-   "status": "open",
-   "id": "T2"
+   "status": "resolved",
+   "id": "T2",
+   "resolvedIn": "name-that-agent"
   },
   {
    "text": "Indra now leads the night shift with the Perception agent squad.",
@@ -118,10 +156,16 @@
    "text": "Mimic slipped out of the agent registry and is hiding as an unapproved local agent on a developer's laptop.",
    "from": "count-every-agent",
    "status": "open"
+  },
+  {
+   "id": "T5",
+   "text": "Nox found out that Fabrikam's board meets on Friday to approve the bank's Copilot rollout.",
+   "from": "name-that-agent",
+   "status": "open"
   }
  ],
  "styleText": "Japanese manga comic art in dramatic black and white: clean, confident ink contour lines with a strong hierarchy of thick and thin strokes; shading built from screentone halftone dots, tone gradients and fine crosshatching instead of painterly blending; large spot blacks for hair and deep shadows and open white paper for highlights; expressive faces with large eyes, sharply shaped brows and a simplified nose and mouth; crisp printed-manga clarity. Strictly monochrome: black ink, white paper and grey screentone only, no colour.",
- "updated": "2026-11-30T15:36:09",
+ "updated": "2026-11-30T15:37:06",
  "seasons": [
   {
    "id": "the-long-night",

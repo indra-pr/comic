@@ -33,6 +33,38 @@
    "chapter": 2
   },
   {
+   "id": "name-that-agent",
+   "slug": "entra-agent-id",
+   "domain": "security",
+   "area": "identity",
+   "path": "security/identity/entra-agent-id",
+   "url": "https://indra-pr.github.io/comic/security/identity/entra-agent-id/",
+   "title": "Name That Agent, Indra!",
+   "tagline": "A manga about Microsoft Entra for AI agents: give every local agent its own identity, block the risky agent without blocking the person, and cut off a rogue agent's connections.",
+   "topic": "Microsoft Entra: Agent ID, Conditional Access and Global Secure Access",
+   "lang": "en",
+   "episodes": 1,
+   "panels": 45,
+   "quizzes": 2,
+   "minutes": 6,
+   "voiced": true,
+   "cover": "security/identity/entra-agent-id/assets/bg/office-sm.webp",
+   "hero": "security/identity/entra-agent-id/assets/ch/indra-think.webp",
+   "cast": [
+    "indra",
+    "rina",
+    "rook",
+    "cobalt",
+    "sage",
+    "nox",
+    "mimic"
+   ],
+   "updated": "2026-11-30",
+   "build": "230d5b972ac0",
+   "season": "shadow-agents",
+   "chapter": 3
+  },
+  {
    "id": "team-up-indra",
    "slug": "perception",
    "domain": "security",

@@ -1,0 +1,15 @@
+{
+ "id": "name-that-agent",
+ "title": "Name That Agent, Indra!",
+ "tagline": "A manga about Microsoft Entra for AI agents: give every local agent its own identity, block the risky agent without blocking the person, and cut off a rogue agent's connections.",
+ "lang": "en",
+ "episodes": 1,
+ "panels": 45,
+ "quizzes": 2,
+ "minutes": 6,
+ "voiced": true,
+ "cover": "assets/bg/office-sm.webp",
+ "hero": "assets/ch/indra-think.webp",
+ "updated": "2026-11-30",
+ "build": "230d5b972ac0"
+}
