@@ -221,6 +221,61 @@
    "chapter": 3
   },
   {
+   "id": "shield-the-gap",
+   "slug": "vulnerability-shielding",
+   "domain": "security",
+   "area": "secops",
+   "path": "security/secops/vulnerability-shielding",
+   "url": "https://indra-pr.github.io/comic/security/secops/vulnerability-shielding/",
+   "title": "Shield the Gap, Indra!",
+   "tagline": "A manga about the hours between a zero-day and its patch: spot it with threat intelligence, check your exposure with Perception, and shield the gap until the fix lands.",
+   "topic": "Microsoft Defender: zero-day intelligence and vulnerability shielding",
+   "lang": "en",
+   "episodes": 1,
+   "panels": 45,
+   "quizzes": 2,
+   "minutes": 6,
+   "voiced": true,
+   "cover": "security/secops/vulnerability-shielding/assets/bg/soc-sm.webp",
+   "hero": "security/secops/vulnerability-shielding/assets/ch/indra-determined.webp",
+   "cast": [
+    "indra",
+    "rina",
+    "rook",
+    "cobalt",
+    "sage",
+    "nox",
+    "mimic"
+   ],
+   "updated": "2026-11-30",
+   "build": "c160d2201a3d",
+   "chars": [
+    {
+     "id": "indra",
+     "x": "determined",
+     "kind": "human",
+     "side": "team",
+     "img": "security/secops/vulnerability-shielding/assets/ch/indra-determined.webp"
+    },
+    {
+     "id": "rina",
+     "x": "serious",
+     "kind": "human",
+     "side": "team",
+     "img": "security/secops/vulnerability-shielding/assets/ch/rina-serious.webp"
+    },
+    {
+     "id": "nox",
+     "x": "angry",
+     "kind": "villain",
+     "side": "villain",
+     "img": "security/secops/vulnerability-shielding/assets/ch/nox-angry.webp"
+    }
+   ],
+   "season": "shadow-agents",
+   "chapter": 6
+  },
+  {
    "id": "team-up-indra",
    "slug": "perception",
    "domain": "security",

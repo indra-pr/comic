@@ -1966,11 +1966,11 @@
    "notes": "Announced 5 Nov 2026, then listed in the Ignite BoN. Guidance 'will soon appear in Secure Now'; On-Premises Baseline Security Mode is 'intended to' build in recommended settings (a future capability). BoN: 'Some protections and guidance are available today, including security updates, hardening guidance, health tools and emergency mitigation capabilities where supported.' Planned: Emergency Mitigation Service 2.0 in Dec 2026 (Exchange, Skype for Business) and Jan 2027 (SharePoint); auto-applied security updates and hardened default configurations in Q1 2027. Supported releases only. No Learn page found.",
    "area": "zero-trust",
    "sourceTitle": "New investments to reduce on premises security risk (Microsoft Tech Community)",
-   "when": "Jan 2027",
+   "when": "from Dec 2026",
    "checked": "2026-11-30",
    "recheck": "2027-01-29"
   }
  ],
  "checked": "2026-11-30",
- "updated": "2026-11-30T13:36:02"
+ "updated": "2026-11-30T18:16:52"
 }

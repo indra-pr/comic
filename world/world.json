@@ -202,6 +202,43 @@
     "Purview's agent activity signals feed dynamic agent risk in Agent 365 {{purview-unified-agent-risk-signals}}.",
     "Announced for January: DLP for Copilot {{purview-dlp-copilot}}, prompt protection for attached and linked files {{purview-prompt-protection}}, and DLP for local agents on Windows {{purview-endpoint-agents}}."
    ]
+  },
+  {
+   "no": 6,
+   "id": "shield-the-gap",
+   "title": "Shield the Gap, Indra!",
+   "topic": "Microsoft Defender: zero-day intelligence and vulnerability shielding",
+   "area": "secops",
+   "season": "shadow-agents",
+   "path": "security/secops/vulnerability-shielding",
+   "url": "https://indra-pr.github.io/comic/security/secops/vulnerability-shielding/",
+   "published": "2026-11-30",
+   "updated": "2026-11-30",
+   "episodes": 1,
+   "summary": "On a quiet holiday night, Defender's zero-day intelligence flags a new server-side remote code execution bug with no patch yet. Perception's Protect against a threat playbook shows Fabrikam is exposed on three public web servers. Vulnerability shielding holds the gap: it stops Nox's live attack, and Indra approves shields for the other two servers until the patch ships, keeping online banking up. But Nox's scanners were also probing Fabrikam's own code.",
+   "recap": "Nox's holiday zero-day hit a shield: Indra protected Fabrikam's public web servers until the patch lands, but Nox started probing a hole in the bank's own code.",
+   "indra": "Learns that when there is no patch yet, you can still buy time safely: a temporary shield, approved by people, until the real fix lands.",
+   "villain": "Nox fired a server-side zero-day at Fabrikam's public web servers on a holiday night; shielding stopped it. Now he hunts a bug in the bank's own code.",
+   "cast": [
+    "indra",
+    "rina",
+    "rook",
+    "cobalt",
+    "sage",
+    "nox",
+    "mimic"
+   ],
+   "places": [
+    "soc",
+    "hideout"
+   ],
+   "learned": [
+    "Zero-day and emerging threats in Defender threat intelligence {{defender-zero-day-experience}}: tags, a zero-day widget, industry and region filters and email notifications put time-sensitive threats first, and a threat article can start Perception's Protect against a threat playbook.",
+    "In Microsoft Perception {{perception-ga}}, the Protect against a threat playbook takes one threat article, and four agents (Threat Intelligence, Recon, Detection Authoring, Posture Prioritization) answer: Am I exposed? Can I detect it? What do I fix first?",
+    "Vulnerability shielding {{mde-vuln-shielding}} puts temporary, targeted protection on vulnerable systems until the patch lands: during an active attack Defender applies it right away; shields are time-bound, reversible in one click, and never replace patching. This preview covers server-side remote code execution bugs only.",
+    "Planned shields come from the Reduce exposure risk playbook {{perception-reduce-exposure}}: the Risk Reduction Agent weighs patching through Intune against a temporary shield, recommends the safest response, and nothing is applied without approval.",
+    "The Integrated Security Operations Center in Defender keeps the work in one place: core capabilities such as case management, playbooks, workbooks, user and entity behavior analytics (UEBA) and third-party ingestion are generally available {{isoc-core}}; the full breadth of SIEM capabilities is in preview {{isoc-full-siem}}, for eligible Microsoft Defender Suite, Microsoft 365 E5 and E7 customers."
+   ]
   }
  ],
  "hooks": [
@@ -250,11 +287,18 @@
    "id": "T7",
    "text": "Done being subtle, Nox is preparing a zero-day attack on Fabrikam's public servers for the holiday weekend.",
    "from": "mind-the-prompt",
+   "status": "resolved",
+   "resolvedIn": "shield-the-gap"
+  },
+  {
+   "id": "T8",
+   "text": "Nox's scanners keep probing an upload route in Fabrikam's own payments app: he believes the bank's own code hides a second way in.",
+   "from": "shield-the-gap",
    "status": "open"
   }
  ],
  "styleText": "Japanese manga comic art in dramatic black and white: clean, confident ink contour lines with a strong hierarchy of thick and thin strokes; shading built from screentone halftone dots, tone gradients and fine crosshatching instead of painterly blending; large spot blacks for hair and deep shadows and open white paper for highlights; expressive faces with large eyes, sharply shaped brows and a simplified nose and mouth; crisp printed-manga clarity. Strictly monochrome: black ink, white paper and grey screentone only, no colour.",
- "updated": "2026-11-30T16:40:16",
+ "updated": "2026-11-30T23:55:45",
  "seasons": [
   {
    "id": "the-long-night",
@@ -280,7 +324,11 @@
     "count-every-agent",
     "name-that-agent",
     "lock-the-laptops",
-    "mind-the-prompt"
+    "mind-the-prompt",
+    "shield-the-gap",
+    "hunt-the-bug",
+    "harden-the-core",
+    "squad-up"
    ]
   }
  ]
