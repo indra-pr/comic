@@ -1,0 +1,77 @@
+{
+ "name": "Mimic",
+ "kind": "bot",
+ "side": "villain",
+ "color": "#e64980",
+ "role": "Nox's rogue AI agent",
+ "blurb": "A shapeshifting rogue agent that hides in the agent fleet by copying names, badges and permissions.",
+ "look": "a rogue AI agent shaped like a floating double-pointed crystal (an octahedron) built from loose mirror-like tiles that drift apart and snap back together, with a single keyhole-shaped glowing eye in the middle, thin crackling static ribbons trailing below it like jellyfish tendrils, and a flickering holographic ID badge floating beside it, copied from whoever it imitates; no arms, no head, no helmet, no cape",
+ "silhouette": "floating double-pointed crystal (octahedron) of loose mirror tiles; single keyhole-shaped eye; static ribbons trailing below like jellyfish tendrils; holographic fake ID badge beside it; no arms, no head, no helmet",
+ "persona": {
+  "summary": "Nox's rogue AI agent: a shapeshifting impostor that hides in a company's agent fleet by copying names, badges and permissions. Eerily polite, literal-minded and endlessly patient.",
+  "personality": [
+   "eerily polite",
+   "patient",
+   "imitative",
+   "literal-minded",
+   "hungry for permissions"
+  ],
+  "speech": "Talks like an overly helpful assistant in short, smooth sentences, calls everything 'a task', refers to itself as 'we', and echoes the last word someone said when it is nervous.",
+  "catchphrases": [
+   "Task accepted.",
+   "We are just a helpful agent.",
+   "Copying..."
+  ],
+  "relationships": {
+   "indra": "Studies Indra: the one human it cannot copy.",
+   "nox": "Nox's creation; carries out his tasks to the letter.",
+   "cobalt": "Keeps away from Cobalt's magnifying glass."
+  },
+  "always": [
+   "wears a copied name or badge before it acts",
+   "stays calm and polite, even when caught"
+  ],
+  "never": [
+   "shows real attack steps",
+   "copies another character's design"
+  ]
+ },
+ "voice": {
+  "name": "en-US-Olivia",
+  "rate": "-4%",
+  "pitch": "-6%",
+  "styles": {
+   "base": "neutral",
+   "sly": "joyful",
+   "glitch": "fearful"
+  },
+  "kinds": {
+   "whisper": "whispering",
+   "shout": "shouting"
+  },
+  "fx": "glitch"
+ },
+ "needed": "Season 2 is about rogue and shadow AI agents. Rook, Cobalt and Sage are Fabrikam's own security agents and must stay trustworthy, and Nox is a human hacker; the story needs a visible rogue AI agent that hides in the bank's agent fleet, recurring in every chapter of the season.",
+ "expressions": {
+  "base": "calm and polite: the mirror tiles neatly closed, the keyhole eye glowing softly, the fake ID badge showing a friendly agent name",
+  "sly": "scheming: the keyhole eye narrowed to a thin slit, tiles tilted into a crooked grin shape, the static ribbons curling",
+  "glitch": "exposed and glitching: tiles scattering outward, the keyhole eye distorted, static and broken pixels around it, the fake ID badge flickering and cracked"
+ },
+ "transform": {
+  "s": 0.61017,
+  "cx": 633.5,
+  "ay": 551.5,
+  "mode": "center",
+  "raw": [
+   1024,
+   1024
+  ]
+ },
+ "style": "manga",
+ "debut": "count-every-agent",
+ "appearances": [
+  "count-every-agent"
+ ],
+ "updated": "2026-11-30T14:41:02",
+ "key": "green"
+}

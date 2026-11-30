@@ -6,6 +6,7 @@
    "id": "indra",
    "name": "Indra",
    "kind": "human",
+   "side": "team",
    "role": "Night-shift SOC analyst",
    "color": "#ff5a36",
    "persona": {
@@ -49,6 +50,10 @@
      "sprite": "indra/sprite-base.webp"
     },
     {
+     "name": "tired",
+     "sprite": "indra/sprite-tired.webp"
+    },
+    {
      "name": "happy",
      "sprite": "indra/sprite-happy.webp"
     },
@@ -74,6 +79,7 @@
    "id": "rina",
    "name": "Rina",
    "kind": "human",
+   "side": "team",
    "role": "SOC lead · Security Admin",
    "color": "#2f6fdf",
    "persona": {
@@ -118,6 +124,10 @@
      "sprite": "rina/sprite-base.webp"
     },
     {
+     "name": "surprised",
+     "sprite": "rina/sprite-surprised.webp"
+    },
+    {
      "name": "happy",
      "sprite": "rina/sprite-happy.webp"
     },
@@ -135,6 +145,7 @@
    "id": "cobalt",
    "name": "Cobalt",
    "kind": "bot",
+   "side": "team",
    "role": "Blue team agent (mascot)",
    "color": "#1f6feb",
    "persona": {
@@ -184,6 +195,7 @@
    "id": "rook",
    "name": "Rook",
    "kind": "bot",
+   "side": "team",
    "role": "Red team agent (mascot)",
    "color": "#e03131",
    "persona": {
@@ -232,6 +244,7 @@
    "id": "sage",
    "name": "Sage",
    "kind": "bot",
+   "side": "team",
    "role": "Green team agent (mascot)",
    "color": "#2f9e44",
    "persona": {
@@ -276,9 +289,68 @@
    ]
   },
   {
+   "id": "mimic",
+   "name": "Mimic",
+   "kind": "bot",
+   "side": "villain",
+   "role": "Nox's rogue AI agent",
+   "color": "#e64980",
+   "persona": {
+    "summary": "Nox's rogue AI agent: a shapeshifting impostor that hides in a company's agent fleet by copying names, badges and permissions. Eerily polite, literal-minded and endlessly patient.",
+    "personality": [
+     "eerily polite",
+     "patient",
+     "imitative",
+     "literal-minded",
+     "hungry for permissions"
+    ],
+    "speech": "Talks like an overly helpful assistant in short, smooth sentences, calls everything 'a task', refers to itself as 'we', and echoes the last word someone said when it is nervous.",
+    "catchphrases": [
+     "Task accepted.",
+     "We are just a helpful agent.",
+     "Copying..."
+    ],
+    "relationships": {
+     "indra": "Studies Indra: the one human it cannot copy.",
+     "nox": "Nox's creation; carries out his tasks to the letter.",
+     "cobalt": "Keeps away from Cobalt's magnifying glass."
+    },
+    "always": [
+     "wears a copied name or badge before it acts",
+     "stays calm and polite, even when caught"
+    ],
+    "never": [
+     "shows real attack steps",
+     "copies another character's design"
+    ]
+   },
+   "voice": "en-US-Olivia (MAI-Voice-2.1) rate -4% pitch -6%, neutral delivery, robot fx \"glitch\"",
+   "voiceSample": null,
+   "avatar": "mimic/avatar.webp",
+   "expressions": [
+    {
+     "name": "base",
+     "sprite": "mimic/sprite-base.webp"
+    },
+    {
+     "name": "sly",
+     "sprite": "mimic/sprite-sly.webp"
+    },
+    {
+     "name": "glitch",
+     "sprite": "mimic/sprite-glitch.webp"
+    }
+   ],
+   "debut": "count-every-agent",
+   "appearances": [
+    "count-every-agent"
+   ]
+  },
+  {
    "id": "nox",
    "name": "Nox",
    "kind": "villain",
+   "side": "villain",
    "role": "Phishing crew (fictional villain)",
    "color": "#7048e8",
    "persona": {
@@ -314,6 +386,10 @@
     {
      "name": "base",
      "sprite": "nox/sprite-base.webp"
+    },
+    {
+     "name": "angry",
+     "sprite": "nox/sprite-angry.webp"
     },
     {
      "name": "defeated",

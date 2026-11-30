@@ -59,6 +59,7 @@
  },
  "expressions": {
   "base": "a calm, confident half-smile, holding the tablet against her chest",
+  "surprised": "surprised: eyes wide and eyebrows raised, mouth open in a short gasp, holding her tablet against her chest",
   "happy": "a warm, proud smile, one hand on her hip",
   "serious": "a stern, focused look, pointing forward with one finger"
  },
@@ -81,7 +82,7 @@
   "text": "Stopping can't be undone: a stopped session can't be resumed.",
   "comic": "team-up-indra"
  },
- "updated": "2026-11-30T12:01:19",
+ "updated": "2026-11-30T14:40:25",
  "key": "green",
  "silhouette": "woman in her late thirties; long straight black hair in a high ponytail; tailored blazer over a turtleneck; pearl earrings; tablet"
 }

@@ -23,12 +23,14 @@
    "title": "Team Up, Indra!",
    "topic": "Microsoft Perception",
    "area": "secops",
+   "season": "the-long-night",
    "path": "security/secops/perception",
    "url": "https://indra-pr.github.io/comic/security/secops/perception/",
    "published": "2026-11-30",
    "updated": "2026-11-30",
    "episodes": 2,
    "summary": "Rookie analyst Indra faces 300 alerts alone on the night shift at Fabrikam Bank while Nox's phishing crew steals sign-in sessions. Rina hands him Microsoft Perception: Rook, Cobalt and Sage map attack paths, turn threat intel into hunts, triage the queue and fix the gaps. When Nox hijacks the payments admin's session, Indra investigates the attack, refuses to disable her account before payroll, has the agent isolate her compromised laptop instead, and cuts Nox off at dawn.",
+   "recap": "On his first night shift, rookie analyst Indra led the Perception agent squad and cut off Nox's session-stealing attack at dawn. Nox escaped, vowing revenge.",
    "indra": "From an overwhelmed rookie to the analyst who commands the agent squad: the agents do the legwork, he makes the high-impact calls.",
    "villain": "Nox stole the payments admin's session token with a fake sign-in page; his path was cut when her laptop was isolated. He escaped, vowing revenge.",
    "cast": [
@@ -59,19 +61,51 @@
   {
    "text": "Nox escaped at dawn swearing \"This isn't over!\": his phishing crew will try a new trick on Fabrikam Bank.",
    "from": "team-up-indra",
-   "status": "open"
+   "status": "open",
+   "id": "T1"
   },
   {
    "text": "Sage's Conditional Access policy for phishing-resistant sign-in was approved by Rina and is rolling out.",
    "from": "team-up-indra",
-   "status": "open"
+   "status": "open",
+   "id": "T2"
   },
   {
    "text": "Indra now leads the night shift with the Perception agent squad.",
    "from": "team-up-indra",
-   "status": "open"
+   "status": "open",
+   "id": "T3"
   }
  ],
  "styleText": "Japanese manga comic art in dramatic black and white: clean, confident ink contour lines with a strong hierarchy of thick and thin strokes; shading built from screentone halftone dots, tone gradients and fine crosshatching instead of painterly blending; large spot blacks for hair and deep shadows and open white paper for highlights; expressive faces with large eyes, sharply shaped brows and a simplified nose and mouth; crisp printed-manga clarity. Strictly monochrome: black ink, white paper and grey screentone only, no colour.",
- "updated": "2026-11-30T12:02:14"
+ "updated": "2026-11-30T15:35:03",
+ "seasons": [
+  {
+   "id": "the-long-night",
+   "no": 1,
+   "title": "The Long Night",
+   "event": "",
+   "facts": [],
+   "blurb": "One attack, one rookie analyst, one long night: Indra meets the agent squad.",
+   "chapters": [
+    "team-up-indra"
+   ]
+  },
+  {
+   "id": "shadow-agents",
+   "no": 2,
+   "title": "Shadow Agents",
+   "event": "Microsoft Ignite 2026",
+   "facts": [
+    "ignite-2026"
+   ],
+   "blurb": "Locked out of human accounts, Nox turns AI agents into his crew. One chapter for each Ignite 2026 security category.",
+   "chapters": [
+    "count-every-agent",
+    "name-that-agent",
+    "lock-the-laptops",
+    "mind-the-prompt"
+   ]
+  }
+ ]
 }

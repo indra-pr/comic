@@ -51,6 +51,7 @@
  },
  "expressions": {
   "base": "a menacing, theatrical pose with one gloved hand raised",
+  "angry": "furious: fists clenched, the fox mask's glowing slit eyes flaring, coat and scarf whipping sideways, teeth bared under the mask's edge",
   "defeated": "recoiling in shock with arms thrown up, the fox mask cracked down the middle"
  },
  "transform": {
@@ -72,7 +73,7 @@
   "text": "Too late, little analyst. That admin session belongs to me now.",
   "comic": "team-up-indra"
  },
- "updated": "2026-11-30T11:59:36",
+ "updated": "2026-11-30T14:40:50",
  "key": "green",
  "silhouette": "hooded figure in a long dark coat; white fox mask with glowing slit eyes; long scarf flowing in the wind; fishing rod with a key-card hook"
 }
