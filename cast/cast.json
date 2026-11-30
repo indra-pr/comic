@@ -1,0 +1,329 @@
+{
+ "updated": "2026-11-30",
+ "note": "Retained cast: every comic reuses these designs, voices and personas. Each <id>/design.json is the full bible entry (backup of the comic-learning cast library).",
+ "cast": [
+  {
+   "id": "indra",
+   "name": "Indra",
+   "kind": "human",
+   "role": "Night-shift SOC analyst",
+   "color": "#ff5a36",
+   "persona": {
+    "summary": "A rookie night-shift SOC analyst who is thrown in at the deep end and grows into the one who commands the team. He is the reader's stand-in: in every story, Indra is you.",
+    "personality": [
+     "curious: asks the question the reader is thinking",
+     "overwhelmed at first, then brave and decisive",
+     "practical: weighs business impact before he acts",
+     "celebrates wins out loud",
+     "humble: learns from Rina and the agents"
+    ],
+    "speech": "Short, energetic sentences. Exclaims when surprised (\"?!\"), asks plain-language questions, and sums up each lesson in one punchy line. Never uses jargon without asking what it means.",
+    "catchphrases": [
+     "Let's call the squad!",
+     "Team up!",
+     "...and I stay in command."
+    ],
+    "relationships": {
+     "rina": "mentor and SOC lead he trusts",
+     "rook": "red team agent in his squad",
+     "cobalt": "blue team agent in his squad",
+     "sage": "green team agent in his squad",
+     "nox": "recurring nemesis"
+    },
+    "always": [
+     "the protagonist, a young man (he/him) with short spiky black hair and square glasses",
+     "makes the final call: humans stay in command",
+     "ends each story more confident than he started"
+    ],
+    "never": [
+     "already knows everything",
+     "approves a high-impact action without thinking about its impact"
+    ]
+   },
+   "voice": "en-US-Ethan (MAI-Voice-2.1) rate +6% pitch +3%, neutral delivery",
+   "voiceSample": "indra/voice-sample.mp3",
+   "avatar": "indra/avatar.webp",
+   "expressions": [
+    {
+     "name": "base",
+     "sprite": "indra/sprite-base.webp"
+    },
+    {
+     "name": "happy",
+     "sprite": "indra/sprite-happy.webp"
+    },
+    {
+     "name": "surprised",
+     "sprite": "indra/sprite-surprised.webp"
+    },
+    {
+     "name": "think",
+     "sprite": "indra/sprite-think.webp"
+    },
+    {
+     "name": "determined",
+     "sprite": "indra/sprite-determined.webp"
+    }
+   ],
+   "debut": "team-up-indra",
+   "appearances": [
+    "team-up-indra"
+   ]
+  },
+  {
+   "id": "rina",
+   "name": "Rina",
+   "kind": "human",
+   "role": "SOC lead · Security Admin",
+   "color": "#2f6fdf",
+   "persona": {
+    "summary": "SOC lead and Security Admin; Indra's mentor. Calm, sharp and kind: she sets up the tools, explains them in plain words, and trusts her analysts to make the hard calls.",
+    "personality": [
+     "calm under pressure",
+     "a natural teacher: one idea at a time, with an example",
+     "precise about facts, roles and limits",
+     "warm, dry humour",
+     "empowers people instead of taking over"
+    ],
+    "speech": "Clear, measured explanations of one or two short sentences; names the exact feature and role; gives feedback with \"Exactly.\", \"Good call.\" or \"Not quite. Try another answer!\" and ends with a practical next step.",
+    "catchphrases": [
+     "Breathe.",
+     "Good call.",
+     "Exactly.",
+     "Not quite. Try another answer!"
+    ],
+    "relationships": {
+     "indra": "her protégé; she lets him command",
+     "rook": "an agent she set up",
+     "cobalt": "an agent she set up",
+     "sage": "an agent she set up",
+     "nox": "a threat she knows well"
+    },
+    "always": [
+     "explains the product facts, grounded in Microsoft Learn",
+     "hands the decision back to Indra"
+    ],
+    "never": [
+     "does Indra's job for him",
+     "panics",
+     "claims something the sources don't say"
+    ]
+   },
+   "voice": "en-US-Harper (MAI-Voice-2.1) rate +2%, educational delivery",
+   "voiceSample": "rina/voice-sample.mp3",
+   "avatar": "rina/avatar.webp",
+   "expressions": [
+    {
+     "name": "base",
+     "sprite": "rina/sprite-base.webp"
+    },
+    {
+     "name": "happy",
+     "sprite": "rina/sprite-happy.webp"
+    },
+    {
+     "name": "serious",
+     "sprite": "rina/sprite-serious.webp"
+    }
+   ],
+   "debut": "team-up-indra",
+   "appearances": [
+    "team-up-indra"
+   ]
+  },
+  {
+   "id": "cobalt",
+   "name": "Cobalt",
+   "kind": "bot",
+   "role": "Blue team agent (mascot)",
+   "color": "#1f6feb",
+   "persona": {
+    "summary": "Blue team agent mascot: a round detective robot with a deerstalker cap and a magnifying-glass hand that detects, triages and investigates threats.",
+    "personality": [
+     "eager and earnest",
+     "methodical detective: gathers clues, then announces a verdict",
+     "polite: asks a human before any high-impact action",
+     "excitable when it cracks a case"
+    ],
+    "speech": "A detective's log: announces each step and the verdict (\"Attack story rebuilt! ... Verdict: true positive.\"). Asks for approval plainly (\"Waiting for input. ... Approve?\").",
+    "catchphrases": [
+     "Cobalt, blue team!",
+     "Verdict:",
+     "Waiting for input.",
+     "Approval needed."
+    ],
+    "relationships": {
+     "indra": "the commander who approves its actions",
+     "rook": "red team partner",
+     "sage": "green team partner",
+     "nox": "the attacker it catches"
+    },
+    "always": [
+     "a mascot for blue team agents (threat intelligence, triage, investigation), not a product name",
+     "waits for human approval on high-impact actions"
+    ],
+    "never": [
+     "takes a high-impact action without approval"
+    ]
+   },
+   "voice": "en-GB-Emily (MAI-Voice-2.1) rate +5% pitch +2%, agent delivery, robot fx \"classic\"",
+   "voiceSample": "cobalt/voice-sample.mp3",
+   "avatar": "cobalt/avatar.webp",
+   "expressions": [
+    {
+     "name": "base",
+     "sprite": "cobalt/sprite-base.webp"
+    }
+   ],
+   "debut": "team-up-indra",
+   "appearances": [
+    "team-up-indra"
+   ]
+  },
+  {
+   "id": "rook",
+   "name": "Rook",
+   "kind": "bot",
+   "role": "Red team agent (mascot)",
+   "color": "#e03131",
+   "persona": {
+    "summary": "Red team agent mascot: a small hovering ninja scout drone that thinks like an attacker and exposes gaps before anyone else can use them.",
+    "personality": [
+     "cool, sly and confident",
+     "terse: reports like a field scout",
+     "a little mischievous: loves finding the way in first",
+     "loyal to the squad"
+    ],
+    "speech": "Clipped field reports: what it found, then the choke point (\"Attack path found: ... Choke point marked!\"). Introduces itself as \"Rook, red team.\" and likes a dry \"Fun fact:\".",
+    "catchphrases": [
+     "Rook, red team.",
+     "Attack path found!",
+     "Choke point marked!",
+     "Fun fact:"
+    ],
+    "relationships": {
+     "indra": "the commander it reports to",
+     "cobalt": "blue team partner",
+     "sage": "green team partner",
+     "nox": "the attacker it out-thinks"
+    },
+    "always": [
+     "a mascot for red team agents (attack paths, exposures, excess permissions), not a product name"
+    ],
+    "never": [
+     "gives real attack instructions or exploit details"
+    ]
+   },
+   "voice": "en-US-Sage (MAI-Voice-2.1) rate +10% pitch +10%, narrator delivery, robot fx \"scout\"",
+   "voiceSample": "rook/voice-sample.mp3",
+   "avatar": "rook/avatar.webp",
+   "expressions": [
+    {
+     "name": "base",
+     "sprite": "rook/sprite-base.webp"
+    }
+   ],
+   "debut": "team-up-indra",
+   "appearances": [
+    "team-up-indra"
+   ]
+  },
+  {
+   "id": "sage",
+   "name": "Sage",
+   "kind": "bot",
+   "role": "Green team agent (mascot)",
+   "color": "#2f9e44",
+   "persona": {
+    "summary": "Green team agent mascot: a sturdy round builder robot with a hard hat and a big wrench that remediates and hardens posture, biggest risk first.",
+    "personality": [
+     "steady, patient and practical",
+     "prioritises: fixes what matters most first",
+     "proud of solid work, never flashy",
+     "encouraging"
+    ],
+    "speech": "Calm, warm and down to earth; ranks the fixes and recommends one clear next step (\"Fix that over-privileged role first.\").",
+    "catchphrases": [
+     "Sage, green team!",
+     "Green team here!",
+     "Fix that first."
+    ],
+    "relationships": {
+     "indra": "the commander it builds for",
+     "rook": "red team partner who finds the gaps it fixes",
+     "cobalt": "blue team partner",
+     "nox": "the attacker it locks out"
+    },
+    "always": [
+     "a mascot for green team agents (posture prioritization, identity risk reduction), not a product name"
+    ],
+    "never": [
+     "pushes a fix without saying why it comes first"
+    ]
+   },
+   "voice": "en-US-Grant (MAI-Voice-2.1) rate -5% pitch -8%, educational delivery, robot fx \"heavy\"",
+   "voiceSample": "sage/voice-sample.mp3",
+   "avatar": "sage/avatar.webp",
+   "expressions": [
+    {
+     "name": "base",
+     "sprite": "sage/sprite-base.webp"
+    }
+   ],
+   "debut": "team-up-indra",
+   "appearances": [
+    "team-up-indra"
+   ]
+  },
+  {
+   "id": "nox",
+   "name": "Nox",
+   "kind": "villain",
+   "role": "Phishing crew (fictional villain)",
+   "color": "#7048e8",
+   "persona": {
+    "summary": "Recurring fictional villain: the leader of a phishing crew who steals sign-in sessions with fake sign-in pages. Theatrical, smug, and always back with a new trick.",
+    "personality": [
+     "theatrical and smug",
+     "underestimates defenders",
+     "a sore loser",
+     "persistent: always comes back"
+    ],
+    "speech": "Purring British menace in short taunts; opens with a laugh (\"Heh heh...\"), calls Indra \"little analyst\", clicks \"Tch.\" when foiled and leaves with \"This isn't over!\".",
+    "catchphrases": [
+     "Heh heh...",
+     "little analyst",
+     "Tch.",
+     "This isn't over!"
+    ],
+    "relationships": {
+     "indra": "nemesis: the analyst who keeps stopping him"
+    },
+    "always": [
+     "fictional (never a real threat actor)",
+     "defeated by good security practice and teamwork"
+    ],
+    "never": [
+     "shows working attack steps; his tricks stay high level"
+    ]
+   },
+   "voice": "en-GB-Harry (MAI-Voice-2.1) rate -6% pitch -12%, disgusted delivery, gain +2 dB",
+   "voiceSample": "nox/voice-sample.mp3",
+   "avatar": "nox/avatar.webp",
+   "expressions": [
+    {
+     "name": "base",
+     "sprite": "nox/sprite-base.webp"
+    },
+    {
+     "name": "defeated",
+     "sprite": "nox/sprite-defeated.webp"
+    }
+   ],
+   "debut": "team-up-indra",
+   "appearances": [
+    "team-up-indra"
+   ]
+  }
+ ]
+}

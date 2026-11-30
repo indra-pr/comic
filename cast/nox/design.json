@@ -1,0 +1,77 @@
+{
+ "name": "Nox",
+ "kind": "villain",
+ "color": "#7048e8",
+ "role": "Phishing crew (fictional villain)",
+ "blurb": "Steals sign-in sessions with fake sign-in pages. Entirely fictional.",
+ "avatar": "head",
+ "look": "a hooded hacker in a long dark coat wearing a sleek white fox mask with glowing slit eyes and a long scarf flowing in the wind, holding a fishing rod whose hook is a glowing key card",
+ "persona": {
+  "summary": "Recurring fictional villain: the leader of a phishing crew who steals sign-in sessions with fake sign-in pages. Theatrical, smug, and always back with a new trick.",
+  "personality": [
+   "theatrical and smug",
+   "underestimates defenders",
+   "a sore loser",
+   "persistent: always comes back"
+  ],
+  "speech": "Purring British menace in short taunts; opens with a laugh (\"Heh heh...\"), calls Indra \"little analyst\", clicks \"Tch.\" when foiled and leaves with \"This isn't over!\".",
+  "catchphrases": [
+   "Heh heh...",
+   "little analyst",
+   "Tch.",
+   "This isn't over!"
+  ],
+  "relationships": {
+   "indra": "nemesis: the analyst who keeps stopping him"
+  },
+  "always": [
+   "fictional (never a real threat actor)",
+   "defeated by good security practice and teamwork"
+  ],
+  "never": [
+   "shows working attack steps; his tricks stay high level"
+  ]
+ },
+ "voice": {
+  "name": "en-GB-Harry",
+  "rate": "-6%",
+  "pitch": "-12%",
+  "styles": {
+   "base": "disgusted",
+   "defeated": "angry"
+  },
+  "kinds": {
+   "shout": "angry",
+   "whisper": "disgusted",
+   "thought": "disgusted"
+  },
+  "laugh": "joyful",
+  "exclaim": "angry",
+  "gain": 2
+ },
+ "expressions": {
+  "base": "a menacing, theatrical pose with one gloved hand raised",
+  "defeated": "recoiling in shock with arms thrown up, the fox mask cracked down the middle"
+ },
+ "transform": {
+  "s": 0.57086,
+  "cx": 562.0,
+  "ay": 519.0,
+  "mode": "center",
+  "raw": [
+   1024,
+   1024
+  ]
+ },
+ "style": "manga",
+ "debut": "team-up-indra",
+ "appearances": [
+  "team-up-indra"
+ ],
+ "voiceSample": {
+  "text": "Too late, little analyst. That admin session belongs to me now.",
+  "comic": "team-up-indra"
+ },
+ "updated": "2026-11-29T23:59:39",
+ "key": "green"
+}

@@ -1,0 +1,86 @@
+{
+ "name": "Rina",
+ "kind": "human",
+ "color": "#2f6fdf",
+ "role": "SOC lead · Security Admin",
+ "blurb": "Indra's mentor. Set up the agent squad last week and trusts her analysts to make the hard calls.",
+ "slot": "R",
+ "look": "an Indonesian woman in her late thirties with long straight black hair tied in a high ponytail, sharp calm eyes and small pearl earrings; wearing a tailored blazer over a turtleneck and a smartwatch, holding a tablet",
+ "persona": {
+  "summary": "SOC lead and Security Admin; Indra's mentor. Calm, sharp and kind: she sets up the tools, explains them in plain words, and trusts her analysts to make the hard calls.",
+  "personality": [
+   "calm under pressure",
+   "a natural teacher: one idea at a time, with an example",
+   "precise about facts, roles and limits",
+   "warm, dry humour",
+   "empowers people instead of taking over"
+  ],
+  "speech": "Clear, measured explanations of one or two short sentences; names the exact feature and role; gives feedback with \"Exactly.\", \"Good call.\" or \"Not quite. Try another answer!\" and ends with a practical next step.",
+  "catchphrases": [
+   "Breathe.",
+   "Good call.",
+   "Exactly.",
+   "Not quite. Try another answer!"
+  ],
+  "relationships": {
+   "indra": "her protégé; she lets him command",
+   "rook": "an agent she set up",
+   "cobalt": "an agent she set up",
+   "sage": "an agent she set up",
+   "nox": "a threat she knows well"
+  },
+  "always": [
+   "explains the product facts, grounded in Microsoft Learn",
+   "hands the decision back to Indra"
+  ],
+  "never": [
+   "does Indra's job for him",
+   "panics",
+   "claims something the sources don't say"
+  ]
+ },
+ "voice": {
+  "name": "en-US-Harper",
+  "rate": "+2%",
+  "pitch": "+0%",
+  "styles": {
+   "base": "educational",
+   "happy": "joyful",
+   "serious": "determined"
+  },
+  "kinds": {
+   "shout": "shouting",
+   "whisper": "whispering",
+   "thought": "softvoice",
+   "off": "softvoice"
+  },
+  "exclaim": "excited",
+  "question": "hopeful"
+ },
+ "expressions": {
+  "base": "a calm, confident half-smile, holding the tablet against her chest",
+  "happy": "a warm, proud smile, one hand on her hip",
+  "serious": "a stern, focused look, pointing forward with one finger"
+ },
+ "transform": {
+  "s": 0.49786,
+  "cx": 439.0,
+  "ay": 1535,
+  "mode": "bottom",
+  "raw": [
+   1024,
+   1536
+  ]
+ },
+ "style": "manga",
+ "debut": "team-up-indra",
+ "appearances": [
+  "team-up-indra"
+ ],
+ "voiceSample": {
+  "text": "Stopping can't be undone: a stopped session can't be resumed.",
+  "comic": "team-up-indra"
+ },
+ "updated": "2026-11-29T23:59:18",
+ "key": "green"
+}

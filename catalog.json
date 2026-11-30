@@ -1,0 +1,35 @@
+{
+ "comics": [
+  {
+   "id": "team-up-indra",
+   "slug": "perception",
+   "domain": "security",
+   "area": "secops",
+   "path": "security/secops/perception",
+   "url": "https://indra-pr.github.io/comic/security/secops/perception/",
+   "title": "Team Up, Indra!",
+   "tagline": "A manga about Microsoft Perception: red, blue and green team AI agents defend one bank through one long night, with a human in command.",
+   "topic": "Microsoft Perception",
+   "lang": "en",
+   "episodes": 2,
+   "panels": 72,
+   "quizzes": 4,
+   "minutes": 8,
+   "voiced": true,
+   "cover": "security/secops/perception/assets/bg/soc-sm.webp",
+   "hero": "security/secops/perception/assets/ch/indra-determined.webp",
+   "cast": [
+    "indra",
+    "rina",
+    "rook",
+    "cobalt",
+    "sage",
+    "nox"
+   ],
+   "updated": "2026-11-30"
+  }
+ ],
+ "redirects": [],
+ "updated": "2026-11-30",
+ "layout": "Each comic lives at <domain>/<area>/<slug>/. Areas come from the comic-learning config; cast/ holds the retained characters."
+}

@@ -1,0 +1,54 @@
+# Comic Learning
+
+Interactive manga that make Microsoft Security easy to understand, starring Indra. **Read them here: https://indra-pr.github.io/comic/**
+
+## Comics
+
+| Comic | Topic | Folder | Length |
+|---|---|---|---|
+| [Team Up, Indra!](https://indra-pr.github.io/comic/security/secops/perception/) | Microsoft Perception | `security/secops/perception/` | 2 ep, 8 min, voiced |
+
+## How this repo is organised
+
+```
+index.html, catalog.json     the library page and a machine-readable list of every comic (generated)
+security/<area>/<slug>/      one comic per folder: index.html + assets/ + comic.json
+cast/                        the cast bible: one design, voice and persona per character (+ backup of the designs)
+_shared/                     fonts and licences
+```
+
+Every new Microsoft Security comic goes into the area that matches its main product:
+
+| Folder | Area | Covers |
+|---|---|---|
+| `security/secops/` | Security Operations | Microsoft Defender XDR, Microsoft Sentinel, Microsoft Security Copilot, Microsoft Perception and its agents, threat intelligence, exposure management, incident response |
+| `security/identity/` | Identity & Access | Microsoft Entra ID, Conditional Access, ID Protection, ID Governance, Privileged Identity Management, Entra Agent ID, Verified ID, Global Secure Access |
+| `security/data/` | Data Security & Compliance | Microsoft Purview: Information Protection, Data Loss Prevention, Insider Risk Management, DSPM, eDiscovery, Audit, Compliance Manager |
+| `security/endpoint/` | Endpoints & Devices | Microsoft Intune, Defender for Endpoint, Defender Vulnerability Management, Windows security |
+| `security/cloud/` | Cloud & DevSecOps | Microsoft Defender for Cloud, GitHub Advanced Security, Azure Firewall, Web Application Firewall, DDoS Protection, Key Vault |
+| `security/ai/` | Securing AI | Protecting Copilot, AI apps and agents: DSPM for AI, Defender for AI services, Azure AI Content Safety and Prompt Shields, AI red teaming, agent governance |
+| `security/zero-trust/` | Zero Trust & Strategy | Zero Trust, Secure Future Initiative, Microsoft Cybersecurity Reference Architectures, security adoption and strategy, licensing journeys |
+
+A comic's address is `https://indra-pr.github.io/comic/security/<area>/<slug>/`. If a comic ever moves, a redirect stays at its old address.
+
+## The cast
+
+Every comic reuses the same characters: the same design, the same voice and the same persona. Indra is always the hero.
+
+| Character | Role | Voice (MAI-Voice-2.1) |
+|---|---|---|
+| [Indra](https://indra-pr.github.io/comic/cast/#indra) | Night-shift SOC analyst | en-US-Ethan (MAI-Voice-2.1) rate +6% pitch +3%, neutral delivery |
+| [Rina](https://indra-pr.github.io/comic/cast/#rina) | SOC lead · Security Admin | en-US-Harper (MAI-Voice-2.1) rate +2%, educational delivery |
+| [Cobalt](https://indra-pr.github.io/comic/cast/#cobalt) | Blue team agent (mascot) | en-GB-Emily (MAI-Voice-2.1) rate +5% pitch +2%, agent delivery, robot fx "classic" |
+| [Rook](https://indra-pr.github.io/comic/cast/#rook) | Red team agent (mascot) | en-US-Sage (MAI-Voice-2.1) rate +10% pitch +10%, narrator delivery, robot fx "scout" |
+| [Sage](https://indra-pr.github.io/comic/cast/#sage) | Green team agent (mascot) | en-US-Grant (MAI-Voice-2.1) rate -5% pitch -8%, educational delivery, robot fx "heavy" |
+| [Nox](https://indra-pr.github.io/comic/cast/#nox) | Phishing crew (fictional villain) | en-GB-Harry (MAI-Voice-2.1) rate -6% pitch -12%, disgusted delivery, gain +2 dB |
+
+## How comics are made
+
+Each comic is written and built with the comic-learning skill in Microsoft Scout: a plot-driven script with facts grounded in Microsoft Learn,
+manga art generated with GPT Image 2.5 Sunburst from retained character designs, and character voices from MAI-Voice-2.1 (AI-generated,
+preview). `scripts/publish.mjs` builds each comic as a static site into its folder and regenerates this README, the library page and
+`catalog.json`.
+
+Lettering uses the Bangers font (SIL Open Font License 1.1, see `_shared/OFL-Bangers.txt`). All characters and companies are fictional.

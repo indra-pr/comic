@@ -1,0 +1,88 @@
+{
+ "name": "Indra",
+ "kind": "human",
+ "color": "#ff5a36",
+ "look": "a young Indonesian man in his early twenties, the hero of the story, with short spiky black hair and square black-framed glasses, bright determined eyes behind the glasses and a friendly face; wearing an open zip-up hoodie over a plain T-shirt, slim trousers, an ID badge on a lanyard and a wireless headset resting around his neck",
+ "key": "green",
+ "slot": "L",
+ "expressions": {
+  "base": "a calm, friendly half-smile, hands relaxed at his sides",
+  "happy": "a big confident grin, giving a thumbs up",
+  "surprised": "eyes wide and mouth open in shock, both hands raised in front of his chest",
+  "think": "pondering, one hand on his chin, eyes glancing up",
+  "determined": "a fierce, determined look with narrowed eyes, clenching one fist in front of his chest"
+ },
+ "transform": {
+  "s": 0.56123,
+  "cx": 505.0,
+  "ay": 1535,
+  "mode": "bottom",
+  "raw": [
+   1024,
+   1536
+  ]
+ },
+ "style": "manga",
+ "updated": "2026-11-29T23:59:05",
+ "voice": {
+  "name": "en-US-Ethan",
+  "rate": "+6%",
+  "pitch": "+3%",
+  "styles": {
+   "base": "neutral",
+   "happy": "joyful",
+   "surprised": "surprised",
+   "think": "neutral",
+   "determined": "determined"
+  },
+  "kinds": {
+   "shout": "shouting",
+   "whisper": "whispering",
+   "thought": "softvoice"
+  },
+  "exclaim": "excited",
+  "question": "hopeful"
+ },
+ "role": "Night-shift SOC analyst",
+ "blurb": "Rookie analyst on the night shift, about to command a squad of AI agents. In the story, Indra is you.",
+ "persona": {
+  "summary": "A rookie night-shift SOC analyst who is thrown in at the deep end and grows into the one who commands the team. He is the reader's stand-in: in every story, Indra is you.",
+  "personality": [
+   "curious: asks the question the reader is thinking",
+   "overwhelmed at first, then brave and decisive",
+   "practical: weighs business impact before he acts",
+   "celebrates wins out loud",
+   "humble: learns from Rina and the agents"
+  ],
+  "speech": "Short, energetic sentences. Exclaims when surprised (\"?!\"), asks plain-language questions, and sums up each lesson in one punchy line. Never uses jargon without asking what it means.",
+  "catchphrases": [
+   "Let's call the squad!",
+   "Team up!",
+   "...and I stay in command."
+  ],
+  "relationships": {
+   "rina": "mentor and SOC lead he trusts",
+   "rook": "red team agent in his squad",
+   "cobalt": "blue team agent in his squad",
+   "sage": "green team agent in his squad",
+   "nox": "recurring nemesis"
+  },
+  "always": [
+   "the protagonist, a young man (he/him) with short spiky black hair and square glasses",
+   "makes the final call: humans stay in command",
+   "ends each story more confident than he started"
+  ],
+  "never": [
+   "already knows everything",
+   "approves a high-impact action without thinking about its impact"
+  ]
+ },
+ "debut": "team-up-indra",
+ "appearances": [
+  "team-up-indra"
+ ],
+ "voiceSample": {
+  "text": "So the agents do the legwork... and I stay in command.",
+  "comic": "team-up-indra"
+ }
+}

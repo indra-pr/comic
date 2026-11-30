@@ -1,0 +1,72 @@
+{
+ "name": "Cobalt",
+ "kind": "bot",
+ "color": "#1f6feb",
+ "role": "Blue team agent (mascot)",
+ "blurb": "Detects, triages and investigates. Stands for blue team agents such as the Threat Intelligence, Triage and Attack Investigation agents.",
+ "look": "a round detective robot wearing a small deerstalker-style cap, with a big magnifying-glass hand, a shield emblem on its chest and a single glowing visor strip for eyes",
+ "persona": {
+  "summary": "Blue team agent mascot: a round detective robot with a deerstalker cap and a magnifying-glass hand that detects, triages and investigates threats.",
+  "personality": [
+   "eager and earnest",
+   "methodical detective: gathers clues, then announces a verdict",
+   "polite: asks a human before any high-impact action",
+   "excitable when it cracks a case"
+  ],
+  "speech": "A detective's log: announces each step and the verdict (\"Attack story rebuilt! ... Verdict: true positive.\"). Asks for approval plainly (\"Waiting for input. ... Approve?\").",
+  "catchphrases": [
+   "Cobalt, blue team!",
+   "Verdict:",
+   "Waiting for input.",
+   "Approval needed."
+  ],
+  "relationships": {
+   "indra": "the commander who approves its actions",
+   "rook": "red team partner",
+   "sage": "green team partner",
+   "nox": "the attacker it catches"
+  },
+  "always": [
+   "a mascot for blue team agents (threat intelligence, triage, investigation), not a product name",
+   "waits for human approval on high-impact actions"
+  ],
+  "never": [
+   "takes a high-impact action without approval"
+  ]
+ },
+ "voice": {
+  "name": "en-GB-Emily",
+  "rate": "+5%",
+  "pitch": "+2%",
+  "styles": {
+   "base": "agent"
+  },
+  "exclaim": "excited",
+  "question": "agent",
+  "fx": "classic"
+ },
+ "expressions": {
+  "base": "an alert, curious look through its visor, magnifying glass raised"
+ },
+ "transform": {
+  "s": 0.63366,
+  "cx": 592.0,
+  "ay": 569.0,
+  "mode": "center",
+  "raw": [
+   1024,
+   1024
+  ]
+ },
+ "style": "manga",
+ "debut": "team-up-indra",
+ "appearances": [
+  "team-up-indra"
+ ],
+ "voiceSample": {
+  "text": "Waiting for input. I want to disable the payments admin's user account. Approve?",
+  "comic": "team-up-indra"
+ },
+ "updated": "2026-11-29T23:59:26",
+ "key": "green"
+}

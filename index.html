@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comic Learning · Microsoft Security as interactive manga</title>
+<meta name="description" content="Interactive manga that make Microsoft Security easy to understand: a real plot, whiteboard cards, quizzes and character voices. Starring Indra.">
+<meta property="og:title" content="Comic Learning · Microsoft Security as interactive manga">
+<meta property="og:description" content="Interactive manga that make Microsoft Security easy to understand. Starring Indra.">
+<meta property="og:url" content="https://indra-pr.github.io/comic/">
+<meta property="og:image" content="https://indra-pr.github.io/comic/security/secops/perception/assets/bg/soc.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:"Bangers";src:url(_shared/bangers-latin.woff2) format("woff2");font-display:swap}
+:root{--paper:#f6f4ee;--ink:#141414;--spot:#d62839;--dots:radial-gradient(circle,rgba(20,20,20,.13) 0 .9px,transparent 1.2px) 0 0/5px 5px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper) var(--dots);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.5}
+header{padding:clamp(28px,6vw,64px) clamp(16px,5vw,64px) 22px;border-bottom:4px solid var(--ink);background:#fff;background-image:repeating-conic-gradient(rgba(20,20,20,.07) 0 .5deg,transparent .5deg 3.4deg);background-position:80% 50%}
+.k{display:inline-block;padding:.1em .7em 0;background:var(--ink);color:#fff;font-family:Bangers,Impact,sans-serif;font-size:18px;letter-spacing:.1em}
+h1{margin:.12em 0 .1em;font-family:Bangers,Impact,sans-serif;font-weight:400;font-size:clamp(54px,10vw,120px);line-height:.92;letter-spacing:.02em;-webkit-text-stroke:.06em #fff;paint-order:stroke fill;filter:drop-shadow(2px 0 0 var(--ink)) drop-shadow(-2px 0 0 var(--ink)) drop-shadow(0 2px 0 var(--ink)) drop-shadow(0 -2px 0 var(--ink)) drop-shadow(7px 8px 0 rgba(20,20,20,.25))}
+h1 span{color:var(--spot)}
+header p{max-width:42em;margin:.4em 0 0;font-weight:600;font-size:clamp(16px,1.7vw,19px)}
+.castrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:18px}
+.castrow b{margin-right:4px;font-family:Bangers,Impact,sans-serif;font-weight:400;font-size:22px;letter-spacing:.05em}
+.av{display:flex;flex-direction:column;align-items:center;gap:2px;color:inherit;text-decoration:none;font-size:12px;font-weight:700}
+.av img{width:56px;height:56px;border:2.5px solid var(--ink);border-radius:50%;background:#fff;box-shadow:0 0 0 2.5px var(--c);transition:translate .15s}
+.av:hover img{translate:0 -3px}
+main{max-width:1240px;margin:0 auto;padding:clamp(24px,4vw,48px) clamp(14px,4vw,40px)}
+.dom h2{margin:0;font-family:Bangers,Impact,sans-serif;font-weight:400;font-size:clamp(36px,5vw,54px);letter-spacing:.03em}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 6px}
+.chip{padding:.2em .7em;border:2.5px solid var(--ink);background:#fff;color:inherit;text-decoration:none;font-size:14px;font-weight:700;box-shadow:3px 3px 0 var(--ink)}
+.chip i{font-style:normal;margin-left:.3em;padding:0 .4em;background:var(--ink);color:#fff;font-size:12px}
+.chip.none{opacity:.45;box-shadow:none}
+.area{margin-top:26px}
+.area h3{display:inline-block;margin:0;padding:.08em .6em 0;background:var(--ink);color:#fff;font-family:Bangers,Impact,sans-serif;font-weight:400;font-size:26px;letter-spacing:.06em;box-shadow:4px 4px 0 var(--spot)}
+.cv{margin:.5em 0 14px;color:#555;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:26px}
+.cm{display:flex;flex-direction:column;overflow:hidden;color:inherit;text-decoration:none;background:#fff;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink);transition:translate .15s,box-shadow .15s}
+.cm:hover{translate:-2px -3px;box-shadow:11px 11px 0 var(--ink)}
+.art{position:relative;aspect-ratio:16/9;overflow:hidden;background:#fff center/cover no-repeat;border-bottom:3px solid var(--ink)}
+.art::after{content:"";position:absolute;inset:0;background:var(--dots)}
+.art img{position:absolute;right:6%;bottom:-10%;z-index:1;height:120%;filter:drop-shadow(0 0 2px #fff) drop-shadow(5px 6px 0 rgba(20,20,20,.3))}
+.vo{position:absolute;left:10px;top:10px;z-index:2;padding:.08em .6em 0;background:var(--ink);color:#fff;font-family:Bangers,Impact,sans-serif;font-size:17px;letter-spacing:.06em;box-shadow:3px 3px 0 var(--spot)}
+.bd{display:flex;flex-direction:column;gap:6px;padding:14px 16px 16px;flex:1}
+.tp{color:var(--spot);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+.bd b{font-family:Bangers,Impact,sans-serif;font-weight:400;font-size:30px;letter-spacing:.03em;line-height:1}
+.tg{color:#3d3d3d;font-size:15px}
+.mt{display:flex;flex-wrap:wrap;gap:4px 14px;color:#6b6b6b;font-size:13px;font-weight:600}
+.go{align-self:flex-start;margin-top:6px;padding:.25em .9em .15em;background:var(--ink);color:#fff;font-family:Bangers,Impact,sans-serif;font-size:20px;letter-spacing:.06em;box-shadow:3px 3px 0 var(--spot)}
+footer{max-width:1240px;margin:0 auto;padding:10px clamp(14px,4vw,40px) 44px;color:#555;font-size:14px}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<header><span class="k">Interactive manga</span><h1>Comic <span>Learning</span></h1>
+<p>Microsoft Security made easy, one panel at a time: a real plot, whiteboard cards, quizzes and character voices. Starring Indra. Tap a comic to start; it works on phones, tablets and desktops.</p>
+<div class="castrow"><b>The cast</b><a class="av" href="cast/#indra" title="Indra - Night-shift SOC analyst" style="--c:#ff5a36"><img src="cast/indra/avatar.webp" alt="Indra" loading="lazy"><span>Indra</span></a><a class="av" href="cast/#rina" title="Rina - SOC lead · Security Admin" style="--c:#2f6fdf"><img src="cast/rina/avatar.webp" alt="Rina" loading="lazy"><span>Rina</span></a><a class="av" href="cast/#cobalt" title="Cobalt - Blue team agent (mascot)" style="--c:#1f6feb"><img src="cast/cobalt/avatar.webp" alt="Cobalt" loading="lazy"><span>Cobalt</span></a><a class="av" href="cast/#rook" title="Rook - Red team agent (mascot)" style="--c:#e03131"><img src="cast/rook/avatar.webp" alt="Rook" loading="lazy"><span>Rook</span></a><a class="av" href="cast/#sage" title="Sage - Green team agent (mascot)" style="--c:#2f9e44"><img src="cast/sage/avatar.webp" alt="Sage" loading="lazy"><span>Sage</span></a><a class="av" href="cast/#nox" title="Nox - Phishing crew (fictional villain)" style="--c:#7048e8"><img src="cast/nox/avatar.webp" alt="Nox" loading="lazy"><span>Nox</span></a><a class="chip" href="cast/">Meet the cast &#9654;</a></div></header>
+<main><section class="dom" id="security"><h2>Microsoft Security</h2><nav class="chips"><a class="chip" href="#secops" title="Microsoft Defender XDR, Microsoft Sentinel, Microsoft Security Copilot, Microsoft Perception and its agents, threat intelligence, exposure management, incident response">Security Operations <i>1</i></a><a class="chip none" href="#identity" title="Microsoft Entra ID, Conditional Access, ID Protection, ID Governance, Privileged Identity Management, Entra Agent ID, Verified ID, Global Secure Access">Identity &amp; Access <i>0</i></a><a class="chip none" href="#data" title="Microsoft Purview: Information Protection, Data Loss Prevention, Insider Risk Management, DSPM, eDiscovery, Audit, Compliance Manager">Data Security &amp; Compliance <i>0</i></a><a class="chip none" href="#endpoint" title="Microsoft Intune, Defender for Endpoint, Defender Vulnerability Management, Windows security">Endpoints &amp; Devices <i>0</i></a><a class="chip none" href="#cloud" title="Microsoft Defender for Cloud, GitHub Advanced Security, Azure Firewall, Web Application Firewall, DDoS Protection, Key Vault">Cloud &amp; DevSecOps <i>0</i></a><a class="chip none" href="#ai" title="Protecting Copilot, AI apps and agents: DSPM for AI, Defender for AI services, Azure AI Content Safety and Prompt Shields, AI red teaming, agent governance">Securing AI <i>0</i></a><a class="chip none" href="#zero-trust" title="Zero Trust, Secure Future Initiative, Microsoft Cybersecurity Reference Architectures, security adoption and strategy, licensing journeys">Zero Trust &amp; Strategy <i>0</i></a></nav><section class="area" id="secops"><h3>Security Operations</h3><p class="cv">Microsoft Defender XDR, Microsoft Sentinel, Microsoft Security Copilot, Microsoft Perception and its agents, threat intelligence, exposure management, incident response</p><div class="grid"><a class="cm" href="security/secops/perception/"><span class="art" style="background-image:url('security/secops/perception/assets/bg/soc-sm.webp')"><img src="security/secops/perception/assets/ch/indra-determined.webp" alt="" loading="lazy"><span class="vo">&#128266; Voiced</span></span><span class="bd"><span class="tp">Microsoft Perception</span><b>Team Up, Indra!</b><span class="tg">A manga about Microsoft Perception: red, blue and green team AI agents defend one bank through one long night, with a human in command.</span><span class="mt"><span>2 episodes</span><span>8 min</span><span>4 quizzes</span><span>English</span></span><span class="go">Read &#9654;</span></span></a></div></section></section></main>
+<footer><p>Made with the comic-learning skill in Microsoft Scout. Art: GPT Image 2.5 Sunburst. Voices: AI-generated with MAI-Voice-2.1 (preview). Lettering: Bangers (SIL Open Font License 1.1, <a href="_shared/OFL-Bangers.txt">licence</a>). All characters and companies are fictional; product facts link to Microsoft Learn inside each comic. <a href="catalog.json">catalog.json</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,68 @@
+{
+ "name": "Sage",
+ "kind": "bot",
+ "color": "#2f9e44",
+ "role": "Green team agent (mascot)",
+ "blurb": "Remediates and hardens. Stands for green team agents such as the Posture Prioritization and Identity Risk Reduction agents.",
+ "look": "a sturdy round builder robot wearing a hard hat, holding a big wrench, with a gear emblem on its chest and friendly round eyes",
+ "persona": {
+  "summary": "Green team agent mascot: a sturdy round builder robot with a hard hat and a big wrench that remediates and hardens posture, biggest risk first.",
+  "personality": [
+   "steady, patient and practical",
+   "prioritises: fixes what matters most first",
+   "proud of solid work, never flashy",
+   "encouraging"
+  ],
+  "speech": "Calm, warm and down to earth; ranks the fixes and recommends one clear next step (\"Fix that over-privileged role first.\").",
+  "catchphrases": [
+   "Sage, green team!",
+   "Green team here!",
+   "Fix that first."
+  ],
+  "relationships": {
+   "indra": "the commander it builds for",
+   "rook": "red team partner who finds the gaps it fixes",
+   "cobalt": "blue team partner",
+   "nox": "the attacker it locks out"
+  },
+  "always": [
+   "a mascot for green team agents (posture prioritization, identity risk reduction), not a product name"
+  ],
+  "never": [
+   "pushes a fix without saying why it comes first"
+  ]
+ },
+ "voice": {
+  "name": "en-US-Grant",
+  "rate": "-5%",
+  "pitch": "-8%",
+  "styles": {
+   "base": "educational"
+  },
+  "fx": "heavy"
+ },
+ "expressions": {
+  "base": "a cheerful, can-do expression, wrench resting on its shoulder"
+ },
+ "transform": {
+  "s": 0.5703,
+  "cx": 574.0,
+  "ay": 518.5,
+  "mode": "center",
+  "raw": [
+   1024,
+   1024
+  ]
+ },
+ "style": "manga",
+ "debut": "team-up-indra",
+ "appearances": [
+  "team-up-indra"
+ ],
+ "voiceSample": {
+  "text": "Sage, green team! I ranked the fixes by real-world risk, exposure and asset criticality. Fix that over-privileged role first.",
+  "comic": "team-up-indra"
+ },
+ "updated": "2026-11-29T23:59:29",
+ "key": "green"
+}
