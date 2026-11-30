@@ -29,6 +29,29 @@
    ],
    "updated": "2026-11-30",
    "build": "f8cee31f402c",
+   "chars": [
+    {
+     "id": "indra",
+     "x": "determined",
+     "kind": "human",
+     "side": "team",
+     "img": "security/ai/agent-365/assets/ch/indra-determined.webp"
+    },
+    {
+     "id": "rina",
+     "x": "base",
+     "kind": "human",
+     "side": "team",
+     "img": "security/ai/agent-365/assets/ch/rina-base.webp"
+    },
+    {
+     "id": "mimic",
+     "x": "base",
+     "kind": "bot",
+     "side": "villain",
+     "img": "security/ai/agent-365/assets/ch/mimic-base.webp"
+    }
+   ],
    "season": "shadow-agents",
    "chapter": 2
   },
@@ -61,6 +84,29 @@
    ],
    "updated": "2026-11-30",
    "build": "d7ecfdfaed26",
+   "chars": [
+    {
+     "id": "indra",
+     "x": "tired",
+     "kind": "human",
+     "side": "team",
+     "img": "security/endpoint/intune-agents/assets/ch/indra-tired.webp"
+    },
+    {
+     "id": "rina",
+     "x": "base",
+     "kind": "human",
+     "side": "team",
+     "img": "security/endpoint/intune-agents/assets/ch/rina-base.webp"
+    },
+    {
+     "id": "sage",
+     "x": "base",
+     "kind": "bot",
+     "side": "team",
+     "img": "security/endpoint/intune-agents/assets/ch/sage-base.webp"
+    }
+   ],
    "season": "shadow-agents",
    "chapter": 4
   },
@@ -93,6 +139,29 @@
    ],
    "updated": "2026-11-30",
    "build": "c06ac30c3115",
+   "chars": [
+    {
+     "id": "indra",
+     "x": "surprised",
+     "kind": "human",
+     "side": "team",
+     "img": "security/data/purview-copilot/assets/ch/indra-surprised.webp"
+    },
+    {
+     "id": "rina",
+     "x": "serious",
+     "kind": "human",
+     "side": "team",
+     "img": "security/data/purview-copilot/assets/ch/rina-serious.webp"
+    },
+    {
+     "id": "mimic",
+     "x": "glitch",
+     "kind": "bot",
+     "side": "villain",
+     "img": "security/data/purview-copilot/assets/ch/mimic-glitch.webp"
+    }
+   ],
    "season": "shadow-agents",
    "chapter": 5
   },
@@ -125,6 +194,29 @@
    ],
    "updated": "2026-11-30",
    "build": "230d5b972ac0",
+   "chars": [
+    {
+     "id": "indra",
+     "x": "think",
+     "kind": "human",
+     "side": "team",
+     "img": "security/identity/entra-agent-id/assets/ch/indra-think.webp"
+    },
+    {
+     "id": "rina",
+     "x": "serious",
+     "kind": "human",
+     "side": "team",
+     "img": "security/identity/entra-agent-id/assets/ch/rina-serious.webp"
+    },
+    {
+     "id": "mimic",
+     "x": "sly",
+     "kind": "bot",
+     "side": "villain",
+     "img": "security/identity/entra-agent-id/assets/ch/mimic-sly.webp"
+    }
+   ],
    "season": "shadow-agents",
    "chapter": 3
   },
@@ -156,6 +248,29 @@
    ],
    "updated": "2026-11-30",
    "build": "c8c8bb032a69",
+   "chars": [
+    {
+     "id": "rina",
+     "x": "base",
+     "kind": "human",
+     "side": "team",
+     "img": "security/secops/perception/assets/ch/rina-base.webp"
+    },
+    {
+     "id": "indra",
+     "x": "determined",
+     "kind": "human",
+     "side": "team",
+     "img": "security/secops/perception/assets/ch/indra-determined.webp"
+    },
+    {
+     "id": "cobalt",
+     "x": "base",
+     "kind": "bot",
+     "side": "team",
+     "img": "security/secops/perception/assets/ch/cobalt-base.webp"
+    }
+   ],
    "season": "the-long-night",
    "chapter": 1
   }
