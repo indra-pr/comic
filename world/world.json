@@ -128,6 +128,43 @@
     "Global Secure Access closes the network path: the MCP firewall {{entra-mcp-firewall}} allows or blocks MCP servers, tools and prompts, and local agent network controls {{entra-local-agent-network}} set each agent's destinations.",
     "High assurance credentials {{entra-high-assurance-creds}} stop help-desk tricks, while policy plans {{entra-ca-policy-plans}}, MCP Server for IT Admins {{entra-mcp-server-enterprise}} and Backup and Recovery {{entra-backup-recovery}} make big changes safe."
    ]
+  },
+  {
+   "no": 4,
+   "id": "lock-the-laptops",
+   "title": "Lock the Laptops, Indra!",
+   "topic": "Microsoft Intune, Defender for Endpoint and Edge for Business for local AI agents",
+   "area": "endpoint",
+   "season": "shadow-agents",
+   "path": "security/endpoint/intune-agents",
+   "url": "https://indra-pr.github.io/comic/security/endpoint/intune-agents/",
+   "published": "2026-11-30",
+   "updated": "2026-11-30",
+   "episodes": 1,
+   "summary": "At 6:30 in the morning, a sleepless Indra hunts Mimic on the developer laptops. Intune finds the unapproved local agent and marks the laptop noncompliant, so Conditional Access blocks company data until it is removed, while the approved coding agent keeps working inside an execution container. Mimic plants hidden instructions in a project file, and Defender's runtime protection for local agents blocks them. Edge for Business exposes a risky extension and keeps it away from protected pages. Squeezed off the laptops, Mimic hides inside a vendor invoice heading for the boardroom.",
+   "recap": "On the laptops, Intune flagged Mimic's unapproved agent, Defender blocked its hidden instructions and Edge locked out a risky extension. Mimic fled into a vendor invoice.",
+   "indra": "Sees that a device is now a place where agents live: he decides which agents may run, inside which walls, and keeps the developers working.",
+   "villain": "Mimic hid as an unapproved local agent and tried to hijack an approved coding agent with hidden instructions and a browser extension; squeezed off the laptops, it slipped into a vendor invoice.",
+   "cast": [
+    "indra",
+    "rina",
+    "rook",
+    "cobalt",
+    "sage",
+    "nox",
+    "mimic"
+   ],
+   "places": [
+    "office",
+    "soc",
+    "hideout"
+   ],
+   "learned": [
+    "With Agent 365, Intune discovers local agents on managed devices {{intune-agent-discovery}}; a device running an unapproved agent becomes noncompliant, and Conditional Access blocks company data until it is removed {{intune-ca-unapproved-agents}}.",
+    "Microsoft Execution Containers {{intune-execution-containers}} wall in approved agents: Intune sets the file and network limits, and Windows enforces them outside the agent's control.",
+    "Runtime protection for local agents {{mde-local-agent-runtime}} in Defender inspects what an agent reads and, in Block mode, stops hidden instructions before the agent acts.",
+    "Edge for Business shows every extension's risk {{edge-extension-safety}}, keeps extensions off protected pages {{edge-extension-leak-control}}, and gives each agent its own window and identity {{edge-managed-agent-browsing}}."
+   ]
   }
  ],
  "hooks": [
@@ -155,17 +192,24 @@
    "id": "T4",
    "text": "Mimic slipped out of the agent registry and is hiding as an unapproved local agent on a developer's laptop.",
    "from": "count-every-agent",
-   "status": "open"
+   "status": "resolved",
+   "resolvedIn": "lock-the-laptops"
   },
   {
    "id": "T5",
    "text": "Nox found out that Fabrikam's board meets on Friday to approve the bank's Copilot rollout.",
    "from": "name-that-agent",
    "status": "open"
+  },
+  {
+   "id": "T6",
+   "text": "Mimic hid instructions inside a vendor invoice that is on its way to the CFO's Copilot.",
+   "from": "lock-the-laptops",
+   "status": "open"
   }
  ],
  "styleText": "Japanese manga comic art in dramatic black and white: clean, confident ink contour lines with a strong hierarchy of thick and thin strokes; shading built from screentone halftone dots, tone gradients and fine crosshatching instead of painterly blending; large spot blacks for hair and deep shadows and open white paper for highlights; expressive faces with large eyes, sharply shaped brows and a simplified nose and mouth; crisp printed-manga clarity. Strictly monochrome: black ink, white paper and grey screentone only, no colour.",
- "updated": "2026-11-30T15:37:06",
+ "updated": "2026-11-30T15:37:57",
  "seasons": [
   {
    "id": "the-long-night",

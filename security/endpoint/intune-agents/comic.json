@@ -1,0 +1,15 @@
+{
+ "id": "lock-the-laptops",
+ "title": "Lock the Laptops, Indra!",
+ "tagline": "A manga about securing AI agents on the device: find unapproved local agents with Intune, box in the approved ones, stop hidden instructions with Defender, and lock down the browser.",
+ "lang": "en",
+ "episodes": 1,
+ "panels": 41,
+ "quizzes": 2,
+ "minutes": 5,
+ "voiced": true,
+ "cover": "assets/bg/office-sm.webp",
+ "hero": "assets/ch/indra-determined.webp",
+ "updated": "2026-11-30",
+ "build": "d7ecfdfaed26"
+}
