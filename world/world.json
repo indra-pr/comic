@@ -1,0 +1,77 @@
+{
+ "name": "Comic Learning",
+ "protagonist": "indra",
+ "setting": "Fabrikam Bank, a fictional bank headquartered in a tower in Jakarta, Indonesia",
+ "style": "manga",
+ "styleRefs": {
+  "human": "indra",
+  "bot": "cobalt",
+  "villain": "nox"
+ },
+ "rules": [
+  "Indra (a young man with short spiky black hair and square glasses) is the hero of every chapter and the reader's stand-in.",
+  "Reuse the retained cast and places first. Add a new character or place only when the story needs a role or location nobody in the bible can play; then keep it for later chapters.",
+  "Every character keeps its design, drawing style, voice and persona; the manga art style is locked.",
+  "Fabrikam Bank, its people and Nox are fictional. Rook, Cobalt and Sage are mascots for agent categories, never product names.",
+  "Villain tricks stay high level: never working attack steps.",
+  "Facts come from Microsoft Learn plus the latest official announcements, cited in every episode."
+ ],
+ "chapters": [
+  {
+   "no": 1,
+   "id": "team-up-indra",
+   "title": "Team Up, Indra!",
+   "topic": "Microsoft Perception",
+   "area": "secops",
+   "path": "security/secops/perception",
+   "url": "https://indra-pr.github.io/comic/security/secops/perception/",
+   "published": "2026-11-30",
+   "updated": "2026-11-30",
+   "episodes": 2,
+   "summary": "Rookie analyst Indra faces 300 alerts alone on the night shift at Fabrikam Bank while Nox's phishing crew steals sign-in sessions. Rina hands him Microsoft Perception: Rook, Cobalt and Sage map attack paths, turn threat intel into hunts, triage the queue and fix the gaps. When Nox hijacks the payments admin's session, Indra investigates the attack, refuses to disable her account before payroll, has the agent isolate her compromised laptop instead, and cuts Nox off at dawn.",
+   "indra": "From an overwhelmed rookie to the analyst who commands the agent squad: the agents do the legwork, he makes the high-impact calls.",
+   "villain": "Nox stole the payments admin's session token with a fake sign-in page; his path was cut when her laptop was isolated. He escaped, vowing revenge.",
+   "cast": [
+    "indra",
+    "rina",
+    "rook",
+    "cobalt",
+    "sage",
+    "nox"
+   ],
+   "places": [
+    "soc",
+    "dawn"
+   ],
+   "learned": [
+    "Microsoft Perception is a multi-agent security system in the Microsoft Defender portal: specialized AI agents reason, prioritize and act at machine speed while humans stay in control.",
+    "Its agents work in three teams that form a closed loop: red agents expose gaps (Recon), blue agents detect, triage and investigate (Threat Intelligence, Triage, Attack Investigation, Detection Authoring), green agents remediate and harden (Posture Prioritization, Identity Risk Reduction).",
+    "Playbooks are preset by Microsoft and chain agents together: Protect against a threat turns a threat report into attack paths, prioritized fixes and new detections. Chat picks the playbook from plain language.",
+    "The Triage Agent classifies alerts as true or false positives, explains each verdict and learns from feedback.",
+    "The Investigate attack playbook runs an autonomous tier-2 investigation of a Defender incident and returns a verdict, timeline, techniques, indicators of compromise, affected entities and remediation actions.",
+    "High-impact actions pause a session as Waiting for input: approve, reject, or suggest an alternative. Stopping a session can't be undone.",
+    "Green team agents keep hardening: the Identity Risk Reduction Agent recommends Conditional Access changes, such as phishing-resistant authentication, for admins to approve. Sessions record every step.",
+    "Perception is generally available since 17 November 2026; a few agents, such as the Identity Risk Reduction Agent, are still in preview. A Security Admin sets up agents, each with a Microsoft Entra Agent ID; Security Reader can run them. Perception MCP lets GitHub Copilot CLI and VS Code start playbooks."
+   ]
+  }
+ ],
+ "hooks": [
+  {
+   "text": "Nox escaped at dawn swearing \"This isn't over!\": his phishing crew will try a new trick on Fabrikam Bank.",
+   "from": "team-up-indra",
+   "status": "open"
+  },
+  {
+   "text": "Sage's Conditional Access policy for phishing-resistant sign-in was approved by Rina and is rolling out.",
+   "from": "team-up-indra",
+   "status": "open"
+  },
+  {
+   "text": "Indra now leads the night shift with the Perception agent squad.",
+   "from": "team-up-indra",
+   "status": "open"
+  }
+ ],
+ "styleText": "Japanese manga comic art in dramatic black and white: clean, confident ink contour lines with a strong hierarchy of thick and thin strokes; shading built from screentone halftone dots, tone gradients and fine crosshatching instead of painterly blending; large spot blacks for hair and deep shadows and open white paper for highlights; expressive faces with large eyes, sharply shaped brows and a simplified nose and mouth; crisp printed-manga clarity. Strictly monochrome: black ink, white paper and grey screentone only, no colour.",
+ "updated": "2026-11-30T12:02:14"
+}

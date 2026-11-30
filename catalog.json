@@ -26,7 +26,8 @@
     "sage",
     "nox"
    ],
-   "updated": "2026-11-30"
+   "updated": "2026-11-30",
+   "build": "8d32798c43d1"
   }
  ],
  "redirects": [],

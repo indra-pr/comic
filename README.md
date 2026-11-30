@@ -14,6 +14,7 @@ Interactive manga that make Microsoft Security easy to understand, starring Indr
 index.html, catalog.json     the library page and a machine-readable list of every comic (generated)
 security/<area>/<slug>/      one comic per folder: index.html + assets/ + comic.json
 cast/                        the cast bible: one design, voice and persona per character (+ backup of the designs)
+world/                       the world: places, story so far, open plot threads (+ backup of the series bible)
 _shared/                     fonts and licences
 ```
 
@@ -33,7 +34,8 @@ A comic's address is `https://indra-pr.github.io/comic/security/<area>/<slug>/`.
 
 ## The cast
 
-Every comic reuses the same characters: the same design, the same voice and the same persona. Indra is always the hero.
+Every comic reuses the same characters: the same design, the same voice and the same persona. Indra is always the hero. New
+characters join only when a story needs a role nobody in the cast can play, and then stay in the cast for later chapters.
 
 | Character | Role | Voice (MAI-Voice-2.1) |
 |---|---|---|
@@ -43,6 +45,12 @@ Every comic reuses the same characters: the same design, the same voice and the 
 | [Rook](https://indra-pr.github.io/comic/cast/#rook) | Red team agent (mascot) | en-US-Sage (MAI-Voice-2.1) rate +10% pitch +10%, narrator delivery, robot fx "scout" |
 | [Sage](https://indra-pr.github.io/comic/cast/#sage) | Green team agent (mascot) | en-US-Grant (MAI-Voice-2.1) rate -5% pitch -8%, educational delivery, robot fx "heavy" |
 | [Nox](https://indra-pr.github.io/comic/cast/#nox) | Phishing crew (fictional villain) | en-GB-Harry (MAI-Voice-2.1) rate -6% pitch -12%, disgusted delivery, gain +2 dB |
+
+## Story so far
+
+1. [Team Up, Indra!](https://indra-pr.github.io/comic/security/secops/perception/) (Microsoft Perception): Rookie analyst Indra faces 300 alerts alone on the night shift at Fabrikam Bank while Nox's phishing crew steals sign-in sessions. Rina hands him Microsoft Perception: Rook, Cobalt and Sage map attack paths, turn threat intel into hunts, triage the queue and fix the gaps. When Nox hijacks the payments admin's session, Indra investigates the attack, refuses to disable her account before payroll, has the agent isolate her compromised laptop instead, and cuts Nox off at dawn.
+
+The places, the story so far and the open plot threads are on the [world page](https://indra-pr.github.io/comic/world/).
 
 ## How comics are made
 
