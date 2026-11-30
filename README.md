@@ -6,6 +6,7 @@ Interactive manga that make Microsoft Security easy to understand, starring Indr
 
 | Comic | Topic | Folder | Length |
 |---|---|---|---|
+| [Count Every Agent, Indra!](https://indra-pr.github.io/comic/security/ai/agent-365/) | Microsoft Agent 365 | `security/ai/agent-365/` | 1 ep, 6 min, voiced |
 | [Team Up, Indra!](https://indra-pr.github.io/comic/security/secops/perception/) | Microsoft Perception | `security/secops/perception/` | 2 ep, 8 min, voiced |
 
 ## How this repo is organised
@@ -52,6 +53,10 @@ characters join only when a story needs a role nobody in the cast can play, and 
 **Season 1: The Long Night**
 
 1. [Team Up, Indra!](https://indra-pr.github.io/comic/security/secops/perception/) (Microsoft Perception): Rookie analyst Indra faces 300 alerts alone on the night shift at Fabrikam Bank while Nox's phishing crew steals sign-in sessions. Rina hands him Microsoft Perception: Rook, Cobalt and Sage map attack paths, turn threat intel into hunts, triage the queue and fix the gaps. When Nox hijacks the payments admin's session, Indra investigates the attack, refuses to disable her account before payroll, has the agent isolate her compromised laptop instead, and cuts Nox off at dawn.
+
+**Season 2: Shadow Agents** (Microsoft Ignite 2026)
+
+2. [Count Every Agent, Indra!](https://indra-pr.github.io/comic/security/ai/agent-365/) (Microsoft Agent 365): Locked out by phishing-resistant sign-in, Nox unleashes Mimic, a rogue AI agent that hides among Fabrikam Bank's thousand-plus agents. With Agent 365, Indra and the squad count every agent, follow the tools they use and watch one agent's risk climb as it reaches for payroll data. Indra blocks the rogue plugin and quarantines the impostor without shutting down the agents the business needs, but Mimic escapes onto a developer's laptop as a local agent.
 
 The places, the story so far and the open plot threads are on the [world page](https://indra-pr.github.io/comic/world/).
 

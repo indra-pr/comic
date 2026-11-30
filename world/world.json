@@ -55,14 +55,51 @@
     "Green team agents keep hardening: the Identity Risk Reduction Agent recommends Conditional Access changes, such as phishing-resistant authentication, for admins to approve. Sessions record every step.",
     "Perception is generally available since 17 November 2026; a few agents, such as the Identity Risk Reduction Agent, are still in preview. A Security Admin sets up agents, each with a Microsoft Entra Agent ID; Security Reader can run them. Perception MCP lets GitHub Copilot CLI and VS Code start playbooks."
    ]
+  },
+  {
+   "no": 2,
+   "id": "count-every-agent",
+   "title": "Count Every Agent, Indra!",
+   "topic": "Microsoft Agent 365",
+   "area": "ai",
+   "season": "shadow-agents",
+   "path": "security/ai/agent-365",
+   "url": "https://indra-pr.github.io/comic/security/ai/agent-365/",
+   "published": "2026-11-30",
+   "updated": "2026-11-30",
+   "episodes": 1,
+   "summary": "Locked out by phishing-resistant sign-in, Nox unleashes Mimic, a rogue AI agent that hides among Fabrikam Bank's thousand-plus agents. With Agent 365, Indra and the squad count every agent, follow the tools they use and watch one agent's risk climb as it reaches for payroll data. Indra blocks the rogue plugin and quarantines the impostor without shutting down the agents the business needs, but Mimic escapes onto a developer's laptop as a local agent.",
+   "recap": "Locked out by phishing-resistant sign-in, Nox unleashed Mimic, a rogue AI agent. Indra found it among the bank's agents with Agent 365, but Mimic fled to a developer's laptop.",
+   "indra": "Takes command of an agent fleet he has never seen whole: counts it, ranks it by risk, and stops one agent without stopping the business.",
+   "villain": "Nox built Mimic to impersonate a helpful report agent and pull payroll data through an unapproved plugin; exposed, Mimic hid on a developer's laptop as a local agent.",
+   "cast": [
+    "indra",
+    "rina",
+    "rook",
+    "cobalt",
+    "sage",
+    "nox",
+    "mimic"
+   ],
+   "places": [
+    "soc",
+    "hideout"
+   ],
+   "learned": [
+    "Count first: the Agent 365 registry in the Microsoft 365 admin center lists every agent, and usage and activity insights {{a365-usage-insights}} show who uses each one and how it runs.",
+    "The tools registry {{a365-tools-registry}} shows the plugins, skills, MCP servers and connectors agents use: every tool an agent can call is a path.",
+    "Dynamic agent risk {{a365-dynamic-risk}} gives each agent one risk level from runtime signals and blast radius, shared with Defender, Entra and Purview.",
+    "Plugin and skill governance {{a365-plugin-skill-gov}} blocks a bad tool for everyone without switching off the business. Defender discovers local agents on devices {{defender-local-agent-discovery}}, and Agent 365 governs local and shadow agents {{a365-shadow-agent-gov}}."
+   ]
   }
  ],
  "hooks": [
   {
    "text": "Nox escaped at dawn swearing \"This isn't over!\": his phishing crew will try a new trick on Fabrikam Bank.",
    "from": "team-up-indra",
-   "status": "open",
-   "id": "T1"
+   "status": "resolved",
+   "id": "T1",
+   "resolvedIn": "count-every-agent"
   },
   {
    "text": "Sage's Conditional Access policy for phishing-resistant sign-in was approved by Rina and is rolling out.",
@@ -75,10 +112,16 @@
    "from": "team-up-indra",
    "status": "open",
    "id": "T3"
+  },
+  {
+   "id": "T4",
+   "text": "Mimic slipped out of the agent registry and is hiding as an unapproved local agent on a developer's laptop.",
+   "from": "count-every-agent",
+   "status": "open"
   }
  ],
  "styleText": "Japanese manga comic art in dramatic black and white: clean, confident ink contour lines with a strong hierarchy of thick and thin strokes; shading built from screentone halftone dots, tone gradients and fine crosshatching instead of painterly blending; large spot blacks for hair and deep shadows and open white paper for highlights; expressive faces with large eyes, sharply shaped brows and a simplified nose and mouth; crisp printed-manga clarity. Strictly monochrome: black ink, white paper and grey screentone only, no colour.",
- "updated": "2026-11-30T15:35:03",
+ "updated": "2026-11-30T15:36:09",
  "seasons": [
   {
    "id": "the-long-night",

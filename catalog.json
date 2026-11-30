@@ -1,6 +1,38 @@
 {
  "comics": [
   {
+   "id": "count-every-agent",
+   "slug": "agent-365",
+   "domain": "security",
+   "area": "ai",
+   "path": "security/ai/agent-365",
+   "url": "https://indra-pr.github.io/comic/security/ai/agent-365/",
+   "title": "Count Every Agent, Indra!",
+   "tagline": "A manga about Microsoft Agent 365: find every AI agent, see what it touches, and stop the rogue one without stopping the business.",
+   "topic": "Microsoft Agent 365",
+   "lang": "en",
+   "episodes": 1,
+   "panels": 57,
+   "quizzes": 2,
+   "minutes": 6,
+   "voiced": true,
+   "cover": "security/ai/agent-365/assets/bg/soc-sm.webp",
+   "hero": "security/ai/agent-365/assets/ch/indra-determined.webp",
+   "cast": [
+    "indra",
+    "rina",
+    "rook",
+    "cobalt",
+    "sage",
+    "nox",
+    "mimic"
+   ],
+   "updated": "2026-11-30",
+   "build": "f8cee31f402c",
+   "season": "shadow-agents",
+   "chapter": 2
+  },
+  {
    "id": "team-up-indra",
    "slug": "perception",
    "domain": "security",
