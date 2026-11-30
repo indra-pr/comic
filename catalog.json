@@ -65,6 +65,38 @@
    "chapter": 4
   },
   {
+   "id": "mind-the-prompt",
+   "slug": "purview-copilot",
+   "domain": "security",
+   "area": "data",
+   "path": "security/data/purview-copilot",
+   "url": "https://indra-pr.github.io/comic/security/data/purview-copilot/",
+   "title": "Mind the Prompt, Indra!",
+   "tagline": "A manga about keeping sensitive data out of the wrong AI: label it at scale, stop it at the network edge, and see what Purview brings to Copilot next.",
+   "topic": "Microsoft Purview: data security for Copilot and AI agents",
+   "lang": "en",
+   "episodes": 1,
+   "panels": 37,
+   "quizzes": 2,
+   "minutes": 5,
+   "voiced": true,
+   "cover": "security/data/purview-copilot/assets/bg/boardroom-sm.webp",
+   "hero": "security/data/purview-copilot/assets/ch/indra-determined.webp",
+   "cast": [
+    "indra",
+    "rina",
+    "rook",
+    "cobalt",
+    "sage",
+    "nox",
+    "mimic"
+   ],
+   "updated": "2026-11-30",
+   "build": "c06ac30c3115",
+   "season": "shadow-agents",
+   "chapter": 5
+  },
+  {
    "id": "name-that-agent",
    "slug": "entra-agent-id",
    "domain": "security",
