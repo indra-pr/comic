@@ -315,6 +315,48 @@
     "Azure Confidential Clean Rooms {{acc-clean-room}}, in limited preview, run multiparty analytics in a trusted execution environment that keeps each party's raw data hidden from the others and from the cloud operator. Sign up first, and pilot with test data: not for production, personal or regulated data yet.",
     "AI Readiness Initiatives {{perception-ai-readiness}} come to preview in Microsoft Perception in January 2027: initiatives aligned to Secure Now (patching, phishing-resistant admin passkeys, agent discovery and governance, email and file protection), tracked on live tenant data."
    ]
+  },
+  {
+   "no": 9,
+   "id": "squad-up",
+   "title": "Squad Up, Indra!",
+   "topic": "Microsoft Perception: the red, blue and green agent squad, end to end",
+   "area": "secops",
+   "season": "shadow-agents",
+   "path": "security/secops/perception-squad",
+   "url": "https://indra-pr.github.io/comic/security/secops/perception-squad/",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "episodes": 2,
+   "summary": "Nox launches a coordinated campaign across Okta, Salesforce and AWS with Mimic hiding inside as a helpdesk bot. Perception's Triage Agent clears most of the flood, the Attack Investigation Agent rebuilds the timeline and points to Mimic, and human approvals stop Mimic's fake tickets. The Web App Pen Test Agent finds the customer portal's last weakness before Nox does; Indra approves the fix and decommissions Mimic. Nox escapes with a copy of Mimic's code, and Rina makes Indra lead of the agentic SOC, day and night.",
+   "recap": "The full agent squad beat Nox's multi-cloud campaign and Mimic was decommissioned, but Nox escaped with a copy of its code. Indra now leads the agentic SOC, day and night.",
+   "indra": "Grows from rookie night-shift analyst to leader of the agentic SOC: agents do the legwork at machine speed, people make the decisions.",
+   "villain": "Nox's last campaign hit every cloud at once with Mimic hidden inside; it failed, Mimic was decommissioned, and Nox fled with a copy of its code.",
+   "cast": [
+    "indra",
+    "rina",
+    "rook",
+    "cobalt",
+    "sage",
+    "nox",
+    "mimic"
+   ],
+   "places": [
+    "soc",
+    "hideout",
+    "dawn",
+    "socday"
+   ],
+   "learned": [
+    "The Triage Agent {{perception-triage-agent}}, generally available, can triage about 80% of alerts in a typical Defender queue, each with a verdict and its reasoning. That figure is Microsoft's aggregate analysis, not a guarantee for one customer.",
+    "The Attack Investigation Agent {{perception-investigation-agent}}, generally available, traces an attack across endpoints, identities, email, Active Directory and cloud, rebuilds the timeline and recommends prioritized actions.",
+    "Third-party signals {{perception-3p}} are in preview: Triage covers Okta and Salesforce alerts, Attack Investigation covers AWS and Okta, and Detection Authoring covers AWS, Okta and Salesforce.",
+    "APIs and MCP {{perception-apis-mcp}}, in preview, let ITSM, SIEM or SOAR tools start Perception playbooks and get the results back. Your team sets the guardrails and signs off on high-impact actions.",
+    "The Web App Pen Test Agent {{perception-webapp-pentest}}, in invite-only preview, tests a web app you're authorized to test from an attacker's view, and gives evidence, affected endpoints, severity and a proof of concept for each weakness.",
+    "The Protect web app playbook {{perception-webapp-pentest}} recommends fixes, such as a web application firewall rule change, applied once a human approves. A firewall rule buys time; the code still needs its fix.",
+    "Microsoft Perception {{perception-ga}} is generally available: red, blue and green team agents work in one closed loop through playbooks, and automated triggers launch playbooks when an incident meets the criteria you set.",
+    "Humans stay in command: your team sets the guardrails and signs off on high-impact actions, like approving a fix or decommissioning a rogue agent."
+   ]
   }
  ],
  "hooks": [
@@ -335,8 +377,9 @@
   {
    "text": "Indra now leads the night shift with the Perception agent squad.",
    "from": "team-up-indra",
-   "status": "open",
-   "id": "T3"
+   "status": "resolved",
+   "id": "T3",
+   "resolvedIn": "squad-up"
   },
   {
    "id": "T4",
@@ -384,11 +427,18 @@
    "id": "T10",
    "text": "Nox is launching one last coordinated campaign across Fabrikam's clouds and partner apps, with Mimic hiding in the middle.",
    "from": "harden-the-core",
+   "status": "resolved",
+   "resolvedIn": "squad-up"
+  },
+  {
+   "id": "T11",
+   "text": "Nox escaped with a stolen copy of Mimic's code, swearing to come back with a smarter agent.",
+   "from": "squad-up",
    "status": "open"
   }
  ],
  "styleText": "Japanese manga comic art in dramatic black and white: clean, confident ink contour lines with a strong hierarchy of thick and thin strokes; shading built from screentone halftone dots, tone gradients and fine crosshatching instead of painterly blending; large spot blacks for hair and deep shadows and open white paper for highlights; expressive faces with large eyes, sharply shaped brows and a simplified nose and mouth; crisp printed-manga clarity. Strictly monochrome: black ink, white paper and grey screentone only, no colour.",
- "updated": "2026-11-30T23:58:13",
+ "updated": "2026-12-01T00:00:10",
  "seasons": [
   {
    "id": "the-long-night",

@@ -1,0 +1,12 @@
+{
+ "name": "Fabrikam Bank SOC",
+ "label": "Fabrikam Bank SOC (morning)",
+ "scene": "the same security operations center on a clear bright morning after the storm: sunlight streaming through the tall windows, the wall of screens calm and green, coffee cups on the desks, no people",
+ "time": "morning",
+ "variantOf": "soc",
+ "debut": "squad-up",
+ "appearances": [
+  "squad-up"
+ ],
+ "updated": "2026-11-30T23:59:10"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "squad-up",
+ "title": "Squad Up, Indra!",
+ "tagline": "The Season 2 finale: a campaign across every cloud at once meets Perception's full agent squad, with Indra calling the shots.",
+ "lang": "en",
+ "episodes": 2,
+ "panels": 85,
+ "quizzes": 4,
+ "minutes": 11,
+ "voiced": true,
+ "cover": "assets/bg/socday-sm.webp",
+ "hero": "assets/ch/indra-determined.webp",
+ "chars": [
+  {
+   "id": "indra",
+   "x": "happy",
+   "kind": "human",
+   "side": "team",
+   "img": "assets/ch/indra-happy.webp"
+  },
+  {
+   "id": "rina",
+   "x": "happy",
+   "kind": "human",
+   "side": "team",
+   "img": "assets/ch/rina-happy.webp"
+  },
+  {
+   "id": "cobalt",
+   "x": "base",
+   "kind": "bot",
+   "side": "team",
+   "img": "assets/ch/cobalt-base.webp"
+  }
+ ],
+ "updated": "2026-12-01",
+ "build": "a423cb8440fb"
+}
