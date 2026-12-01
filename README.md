@@ -6,8 +6,8 @@ Interactive manga that make Microsoft Security easy to understand, starring Indr
 
 | Comic | Topic | Folder | Length |
 |---|---|---|---|
-| [Squad Up, Indra!](https://indra-pr.github.io/comic/security/secops/perception-squad/) | Microsoft Perception: the red, blue and green agent squad, end to end | `security/secops/perception-squad/` | 2 ep, 11 min, voiced |
 | [Count Every Agent, Indra!](https://indra-pr.github.io/comic/security/ai/agent-365/) | Microsoft Agent 365 | `security/ai/agent-365/` | 1 ep, 6 min, voiced |
+| [Squad Up, Indra!](https://indra-pr.github.io/comic/security/secops/perception-squad/) | Microsoft Perception: the red, blue and green agent squad, end to end | `security/secops/perception-squad/` | 2 ep, 11 min, voiced |
 | [Harden the Core, Indra!](https://indra-pr.github.io/comic/security/zero-trust/secure-foundations/) | Secure foundations: on-premises servers, Windows Server 2028 and post-quantum cryptography | `security/zero-trust/secure-foundations/` | 1 ep, 6 min, voiced |
 | [Hunt the Bug, Indra!](https://indra-pr.github.io/comic/security/cloud/agentic-code-security/) | Codename MDASH and Defender for Cloud with GitHub: agentic code security | `security/cloud/agentic-code-security/` | 1 ep, 6 min, voiced |
 | [Lock the Laptops, Indra!](https://indra-pr.github.io/comic/security/endpoint/intune-agents/) | Microsoft Intune, Defender for Endpoint and Edge for Business for local AI agents | `security/endpoint/intune-agents/` | 1 ep, 5 min, voiced |

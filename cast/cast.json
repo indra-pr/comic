@@ -325,7 +325,7 @@
     ]
    },
    "voice": "en-US-Olivia (MAI-Voice-2.1) rate -4% pitch -6%, neutral delivery, robot fx \"glitch\"",
-   "voiceSample": null,
+   "voiceSample": "mimic/voice-sample.mp3",
    "avatar": "mimic/avatar.webp",
    "expressions": [
     {

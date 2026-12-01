@@ -72,6 +72,10 @@
  "appearances": [
   "count-every-agent"
  ],
- "updated": "2026-12-01T00:00:04",
- "key": "green"
+ "updated": "2026-12-01T10:04:42",
+ "key": "green",
+ "voiceSample": {
+  "text": "Task accepted. We are just a helpful agent.",
+  "comic": "count-every-agent"
+ }
 }

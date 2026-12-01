@@ -66,7 +66,7 @@
    "path": "security/ai/agent-365",
    "url": "https://indra-pr.github.io/comic/security/ai/agent-365/",
    "published": "2026-11-30",
-   "updated": "2026-11-30",
+   "updated": "2026-12-01",
    "episodes": 1,
    "summary": "Locked out by phishing-resistant sign-in, Nox unleashes Mimic, a rogue AI agent that hides among Fabrikam Bank's thousand-plus agents. With Agent 365, Indra and the squad count every agent, follow the tools they use and watch one agent's risk climb as it reaches for payroll data. Indra blocks the rogue plugin and quarantines the impostor without shutting down the agents the business needs, but Mimic escapes onto a developer's laptop as a local agent.",
    "recap": "Locked out by phishing-resistant sign-in, Nox unleashed Mimic, a rogue AI agent. Indra found it among the bank's agents with Agent 365, but Mimic fled to a developer's laptop.",
@@ -438,7 +438,7 @@
   }
  ],
  "styleText": "Japanese manga comic art in dramatic black and white: clean, confident ink contour lines with a strong hierarchy of thick and thin strokes; shading built from screentone halftone dots, tone gradients and fine crosshatching instead of painterly blending; large spot blacks for hair and deep shadows and open white paper for highlights; expressive faces with large eyes, sharply shaped brows and a simplified nose and mouth; crisp printed-manga clarity. Strictly monochrome: black ink, white paper and grey screentone only, no colour.",
- "updated": "2026-12-01T00:00:10",
+ "updated": "2026-12-01T10:05:06",
  "seasons": [
   {
    "id": "the-long-night",
